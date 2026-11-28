@@ -3540,15 +3540,19 @@
     "points": [
       {
         "size": 16,
-        "signed": false,
+        "signed": true,
         "endianness": "big",
-        "c_type": "uint16_t",
+        "c_type": "float",
         "name": "temp",
         "sim": {
           "min": 0,
           "max": 100,
           "inc_min": 0.1,
           "inc_max": 1
+        },
+        "formatter": {
+          "key": "divide",
+          "arg": 10
         }
       }
     ],
@@ -3571,15 +3575,19 @@
     "points": [
       {
         "size": 16,
-        "signed": false,
+        "signed": true,
         "endianness": "big",
-        "c_type": "uint16_t",
+        "c_type": "float",
         "name": "temp",
         "sim": {
           "min": 0,
           "max": 100,
           "inc_min": 0.1,
           "inc_max": 1
+        },
+        "formatter": {
+          "key": "divide",
+          "arg": 10
         }
       }
     ],
