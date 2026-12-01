@@ -3428,7 +3428,7 @@
         "values": [
           17
         ],
-        "doc": "",
+        "doc": "If any efuse is faulted",
         "desc": ""
       },
       {
@@ -3437,7 +3437,7 @@
         "values": [
           18
         ],
-        "doc": "",
+        "doc": "If ethernet fails to initiate on VCU",
         "desc": ""
       }
     ],
