@@ -1,0 +1,22 @@
+name: Check ECU config, build Ajax
+on:
+  push:
+    paths:
+        - 'can-bootloader/**'
+
+jobs:
+  run-build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Clone Ajax
+        uses: actions/checkout@v7
+        with:
+          repository: Northeastern-Electric-Racing/Ajax
+
+      - name: Clone Odyssey-Definitions
+        uses: actions/checkout@v7
+        with:
+          path: "./Odyssey-Definitions"
+
+      - name: Build Ajax
+        run: cargo build
