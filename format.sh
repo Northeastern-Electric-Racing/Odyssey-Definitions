@@ -5,7 +5,7 @@ if [ "$1" = "check" ];
 then
     failed=0
     echo "Checking files"
-    for file in `find ./can-messages -type f`;
+    for file in `find ./can-messages ./can-bootloader -type f`;
     do
     if ! jq . "$file" | diff -q - "$file" > /dev/null;
     then
@@ -18,7 +18,7 @@ then
     exit "$failed" 
 else
     echo "Formatting files"
-    for file in `find ./can-messages -type f`;
+    for file in `find ./can-messages ./can-bootloader -type f`;
     do
        echo "$file"
        jq . "$file" | sponge "$file"		
