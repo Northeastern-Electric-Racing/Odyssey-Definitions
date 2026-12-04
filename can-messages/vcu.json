@@ -3235,6 +3235,46 @@
             ]
           ]
         }
+      },
+      {
+        "size": 1,
+        "signed": false,
+        "name": "EFUSE_FAULT",
+        "c_type": "bool",
+        "sim": {
+          "options": [
+            [
+              0,
+              0.8
+            ],
+            [
+              1,
+              0.2
+            ]
+          ]
+        }
+      },
+      {
+        "size": 1,
+        "signed": false,
+        "name": "ETHERNET_FAULT",
+        "c_type": "bool",
+        "sim": {
+          "options": [
+            [
+              0,
+              0.8
+            ],
+            [
+              1,
+              0.2
+            ]
+          ]
+        }
+      },
+      {
+        "size": 6,
+        "parse": false
       }
     ],
     "fields": [
@@ -3380,6 +3420,24 @@
           16
         ],
         "doc": "If TS Volts is stuck under the Batt Volts Threshold",
+        "desc": ""
+      },
+      {
+        "name": "VCU/Faults/Non-Critical/EFUSE_FAULT",
+        "unit": "",
+        "values": [
+          17
+        ],
+        "doc": "If any efuse is faulted",
+        "desc": ""
+      },
+      {
+        "name": "VCU/Faults/Non-Critical/ETHERNET_FAULT",
+        "unit": "",
+        "values": [
+          18
+        ],
+        "doc": "If ethernet fails to initiate on VCU",
         "desc": ""
       }
     ],
