@@ -1,14 +1,12 @@
 {
-  "schema_version": 1,
-  "can_line_bitrate": 500000,
   "application_boot_request_data": [
     "0xB0",
     "0x07",
     "0x10",
     "0xAD"
   ],
-  "platforms": {
-    "stm32h563": {
+  "mcus": {
+    "stm32h563zi": {
       "flash": {
         "address": "0x08010000",
         "size": "0xF0000"
@@ -17,12 +15,21 @@
         "address": "0x20000000",
         "size": "0xA0000"
       }
+    },
+    "stm32h523ce": {
+      "flash": {
+        "address": "0x08010000",
+        "size": "0x30000"
+      },
+      "ram": {
+        "address": "0x20000000",
+        "size": "0x44000"
+      }
     }
   },
   "ecus": {
     "bms": {
-      "label": "Battery Management System",
-      "platform": "stm32h563",
+      "mcu": "stm32h563zi",
       "can": {
         "request_id": {
           "id": "0x010",
@@ -43,8 +50,7 @@
       }
     },
     "vcu": {
-      "label": "Vehicle Control Unit",
-      "platform": "stm32h563",
+      "mcu": "stm32h563zi",
       "can": {
         "request_id": {
           "id": "0x014",
@@ -64,9 +70,8 @@
         }
       }
     },
-    "lightning": {
-      "label": "Lightning",
-      "platform": "stm32h563",
+    "lightning_gen_one": {
+      "mcu": "stm32h563zi",
       "can": {
         "request_id": {
           "id": "0x040",
@@ -87,8 +92,7 @@
       }
     },
     "msb_front": {
-      "label": "MSB Front",
-      "platform": "stm32h563",
+      "mcu": "stm32h563zi",
       "can": {
         "request_id": {
           "id": "0x044",
@@ -109,8 +113,7 @@
       }
     },
     "msb_back": {
-      "label": "MSB Back",
-      "platform": "stm32h563",
+      "mcu": "stm32h563zi",
       "can": {
         "request_id": {
           "id": "0x048",
@@ -126,6 +129,48 @@
         },
         "boot_request_id": {
           "id": "0x04B",
+          "is_ext": false
+        }
+      }
+    },
+    "lightning": {
+      "mcu": "stm32h523ce",
+      "can": {
+        "request_id": {
+          "id": "0x04C",
+          "is_ext": false
+        },
+        "response_id": {
+          "id": "0x04D",
+          "is_ext": false
+        },
+        "write_data_id": {
+          "id": "0x04E",
+          "is_ext": false
+        },
+        "boot_request_id": {
+          "id": "0x04F",
+          "is_ext": false
+        }
+      }
+    },
+    "smart_bspd": {
+      "mcu": "stm32h523ce",
+      "can": {
+        "request_id": {
+          "id": "0x050",
+          "is_ext": false
+        },
+        "response_id": {
+          "id": "0x051",
+          "is_ext": false
+        },
+        "write_data_id": {
+          "id": "0x052",
+          "is_ext": false
+        },
+        "boot_request_id": {
+          "id": "0x053",
           "is_ext": false
         }
       }
