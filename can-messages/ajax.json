@@ -31,7 +31,7 @@
   },
   {
     "id": "0x043",
-    "desc": "Lightning Boot Request",
+    "desc": "Lightning Gen One Boot Request",
     "is_ext": false,
     "points": [
       {
@@ -62,6 +62,36 @@
   {
     "id": "0x04B",
     "desc": "MSB Back Boot Request",
+    "is_ext": false,
+    "points": [
+      {
+        "size": 32,
+        "name": "boot_request_data",
+        "c_type": "uint32_t",
+        "signed": false,
+        "endianness": "big"
+      }
+    ],
+    "fields": []
+  },
+  {
+    "id": "0x04F",
+    "desc": "Lightning Boot Request",
+    "is_ext": false,
+    "points": [
+      {
+        "size": 32,
+        "name": "boot_request_data",
+        "c_type": "uint32_t",
+        "signed": false,
+        "endianness": "big"
+      }
+    ],
+    "fields": []
+  },
+  {
+    "id": "0x053",
+    "desc": "Smart BSPD Boot Request",
     "is_ext": false,
     "points": [
       {
