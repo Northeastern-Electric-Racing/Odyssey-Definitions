@@ -65,8 +65,8 @@ At the root of any spec-compliant JSON file is a list of Message objects. Each M
 - `is_ext`, boolean representing whether the CAN ID is extended or standard (`false` by default).  This is required to be correct for encodable CAN messages no matter the ID size.  For decode-only CAN messages this can be omitted.  In the case of CGEN, any messages greater than 2^11 will be sent as extended IDs, and lower than 2^11 as standard IDs.
 
 Occassionally you may want Calypso to also send a message on the CAN network. Use the above fields, with these modifications/additions to treat the Message as an Encodable Message:
-- `key`, string representing the key to index the Encodable Message to, e.g. it would be sent to Calypso on `"Calypso/Bidir/Command/{key}"` 
-It is recommended that the decoding of the message be done to the topic `"Calypso/Bidir/State/{key}/{field_name}"`. Note decoding works exactly the same with these messages, so serves as an accurate representation of what Calypso is current sending out to the car.
+- `key`, string representing the key to index the Encodable Message to, e.g. it would be sent to Calypso on `"NER_CMD/{key}/REQ"` 
+It is recommended that the decoding of the message be done to the topic `"CMD_STATE/{key}/{field_name}"` (published as `"NER_DATA/CMD_STATE/{key}/{field_name}"`). Note decoding works exactly the same with these messages, so serves as an accurate representation of what Calypso is current sending out to the car.
 - `bidir_mode`, string specifying which bidirectionality functional profile the message uses (`broadcast` by default). Options:
   - `broadcast`: The message is sent on a loop of about one second with the most recent value, or the default value (see below).  Default value is required.
   - `oneshot`: The message is sent once instantaneously upon reception of a setting.  There are no default values used. 
@@ -119,7 +119,7 @@ Messages should follow these rules:
 - Descriptions should contain only letters and whitespace (`_` is allowed)
 - Message totals should be byte aligned, meaning that the total number of bits in a Message should be a power of 2. If your message doesn't add up to this as you've written it, use a padding CANPoint, and specify the `parse` field as `false`.  Then no NetField is needed
 - Wherever possible, bit-wise decoding and byte-wise decoding should happen in seperate bytes to avoid confusion. Ex. If there are 5 messages of size one (booleans), add a 3 bit filler before adding a 16 bit number
-- Make the topic of an Encodable CAN Message be `"Calypso/Bidir/State/{key}/{field_name}"`
+- Make the topic of an Encodable CAN Message be `"CMD_STATE/{key}/{field_name}"`
 
 Fields should follow these rules:
 - To correlate CAN Points with a NetField, specify the indices of the points (**indexed from one (1)**) in the Field's `values` member
