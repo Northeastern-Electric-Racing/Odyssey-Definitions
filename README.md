@@ -71,9 +71,6 @@ It is recommended that the decoding of the message be done to the topic `"Calyps
   - `broadcast`: The message is sent on a loop of about one second with the most recent value, or the default value (see below).  Default value is required.
   - `oneshot`: The message is sent once instantaneously upon reception of a setting.  There are no default values used. 
 
-You may want to publish the fields of a message to additional MQTT clients. Add the following optional field to specify which additional client ports the fields should be published on.
-- `clients`, (optional) list of u16s representing the ports of additional MQTT clients to publish to. Currently supported additional ports are: 1882
-
 #### NetField
 
 Within the `fields` member of a Message object, there is a list of NetField objects. Think 1 MQTT Topic per NetField. Each NetField has the following members:

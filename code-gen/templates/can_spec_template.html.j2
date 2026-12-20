@@ -279,9 +279,6 @@
         &nbsp;<span class="badge">{{ msg.bidir_mode | default("broadcast") }}</span>
       </span>
       {% endif %}
-      {% if msg.clients is defined %}
-      <span><strong>Extra MQTT ports:</strong> {{ msg.clients | join(", ") }}</span>
-      {% endif %}
     </div>
 
     {# ════════════════════════════════

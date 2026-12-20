@@ -40,8 +40,6 @@ pub struct CANMsg {
     pub bidir_mode: BidirMode,
     #[serde(skip_serializing_if = "Option::is_none")]
     pub sim_freq: Option<f32>,
-    #[serde(skip_serializing_if = "Option::is_none")]
-    pub clients: Option<Vec<u16>>,
 }
 
 #[derive(JsonSchema, Debug, Deserialize, Serialize, PartialEq, Copy, Clone)]

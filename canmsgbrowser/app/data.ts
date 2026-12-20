@@ -17,7 +17,6 @@ export const matchesQuery = (msg: CanMsgV2, query: string): boolean => {
         msg.desc,
         msg.key,
         msg.bidir_mode,
-        ...(msg.clients ?? []),
         ...fields.flatMap(f => [f.name, f.unit, f.doc, f.desc]),
         ...points.flatMap(p => [p.name, p.c_type, p.format, p.formatter?.key]),
     ];
