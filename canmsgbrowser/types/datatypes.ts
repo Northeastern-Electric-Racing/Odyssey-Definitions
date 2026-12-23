@@ -26,7 +26,7 @@ export interface CanMsgJsonFileV2 {
 export interface NetFieldV2 {
     name: string;
     unit: string;
-    values?: number[];
+    value?: number;
     doc?: string;
     desc?: string;
 }

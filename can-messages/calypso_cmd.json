@@ -22,9 +22,7 @@
         "name": "CMD_STATE/FanBMSPercent/A",
         "unit": "% (in whole number)",
         "doc": "Control duty cycle (%) of BMS fan",
-        "values": [
-          1
-        ]
+        "value": 1
       }
     ],
     "key": "FanBMSPercent",
@@ -51,9 +49,7 @@
         "name": "CMD_STATE/BalancingBMSDutyCycle/A",
         "unit": "uint8_t",
         "doc": "Balancing duty cycle (%) of BMS globally.",
-        "values": [
-          1
-        ]
+        "value": 1
       }
     ],
     "key": "BalancingBMSDutyCycle",
@@ -91,9 +87,7 @@
       {
         "name": "CMD_STATE/eFuse_Dashboard/state",
         "unit": "",
-        "values": [
-          1
-        ],
+        "value": 1,
         "doc": "Dashboard eFuse state.",
         "desc": "0=ON, 1=AUTO, 2=OFF"
       }
@@ -134,9 +128,7 @@
       {
         "name": "CMD_STATE/eFuse_Brake/state",
         "unit": "",
-        "values": [
-          1
-        ],
+        "value": 1,
         "doc": "Brake eFuse state.",
         "desc": "0=ON, 1=AUTO, 2=OFF"
       }
@@ -177,9 +169,7 @@
       {
         "name": "CMD_STATE/eFuse_Shutdown/state",
         "unit": "",
-        "values": [
-          1
-        ],
+        "value": 1,
         "doc": "Shutdown eFuse state.",
         "desc": "0=ON, 1=AUTO, 2=OFF"
       }
@@ -220,9 +210,7 @@
       {
         "name": "CMD_STATE/eFuse_LV/state",
         "unit": "",
-        "values": [
-          1
-        ],
+        "value": 1,
         "doc": "LV eFuse state.",
         "desc": "0=ON, 1=AUTO, 2=OFF"
       }
@@ -263,9 +251,7 @@
       {
         "name": "CMD_STATE/eFuse_Radfan/state",
         "unit": "",
-        "values": [
-          1
-        ],
+        "value": 1,
         "doc": "Radfan eFuse state.",
         "desc": "0=ON, 1=AUTO, 2=OFF"
       }
@@ -306,9 +292,7 @@
       {
         "name": "CMD_STATE/eFuse_Fanbatt/state",
         "unit": "",
-        "values": [
-          1
-        ],
+        "value": 1,
         "doc": "Fanbatt eFuse state.",
         "desc": "0=ON, 1=AUTO, 2=OFF"
       }
@@ -349,9 +333,7 @@
       {
         "name": "CMD_STATE/eFuse_PumpOne/state",
         "unit": "",
-        "values": [
-          1
-        ],
+        "value": 1,
         "doc": "PumpOne eFuse state.",
         "desc": "0=ON, 1=AUTO, 2=OFF"
       }
@@ -392,9 +374,7 @@
       {
         "name": "CMD_STATE/eFuse_PumpTwo/state",
         "unit": "",
-        "values": [
-          1
-        ],
+        "value": 1,
         "doc": "PumpTwo eFuse state.",
         "desc": "0=ON, 1=AUTO, 2=OFF"
       }
@@ -435,9 +415,7 @@
       {
         "name": "CMD_STATE/eFuse_Battbox/state",
         "unit": "",
-        "values": [
-          1
-        ],
+        "value": 1,
         "doc": "Battbox eFuse state.",
         "desc": "0=ON, 1=AUTO, 2=OFF"
       }
@@ -478,9 +456,7 @@
       {
         "name": "CMD_STATE/eFuse_MC/state",
         "unit": "",
-        "values": [
-          1
-        ],
+        "value": 1,
         "doc": "MC eFuse state.",
         "desc": "0=ON, 1=AUTO, 2=OFF"
       }
@@ -521,9 +497,7 @@
       {
         "name": "CMD_STATE/eFuse_Spare/state",
         "unit": "",
-        "values": [
-          1
-        ],
+        "value": 1,
         "doc": "Spare eFuse state.",
         "desc": "0=ON, 1=AUTO, 2=OFF"
       }
@@ -567,9 +541,7 @@
       {
         "name": "CMD_STATE/RTDSCommand/command",
         "unit": "",
-        "values": [
-          1
-        ],
+        "value": 1,
         "doc": "Command for RTDS.",
         "desc": "0 = Sound RTDS. 1 = Cancel RTDS. 2 = Start Reverse, 3 = Stop Reverse"
       }

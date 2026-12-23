@@ -55,14 +55,24 @@
     ],
     "fields": [
       {
-        "name": "Lightning/IMU/Acceleration",
+        "name": "Lightning/IMU/Acceleration/X",
         "unit": "mg",
-        "values": [
-          1,
-          2,
-          3
-        ],
-        "doc": "Lightning Board IMU Acceleration Data.",
+        "value": 1,
+        "doc": "Lightning Board IMU Acceleration Data. (x axis)",
+        "desc": "The IMU Acceleration Data on the Lightning Board."
+      },
+      {
+        "name": "Lightning/IMU/Acceleration/Y",
+        "unit": "mg",
+        "value": 2,
+        "doc": "Lightning Board IMU Acceleration Data. (y axis)",
+        "desc": "The IMU Acceleration Data on the Lightning Board."
+      },
+      {
+        "name": "Lightning/IMU/Acceleration/Z",
+        "unit": "mg",
+        "value": 3,
+        "doc": "Lightning Board IMU Acceleration Data. (z axis)",
         "desc": "The IMU Acceleration Data on the Lightning Board."
       }
     ],
@@ -124,14 +134,24 @@
     ],
     "fields": [
       {
-        "name": "Lightning/IMU/Gyro",
+        "name": "Lightning/IMU/Gyro/X",
         "unit": "mdps",
-        "values": [
-          1,
-          2,
-          3
-        ],
-        "doc": "Lightning Board IMU Gyroscope Data.",
+        "value": 1,
+        "doc": "Lightning Board IMU Gyroscope Data. (x axis)",
+        "desc": "The IMU Gyroscope Data on the Lightning Board."
+      },
+      {
+        "name": "Lightning/IMU/Gyro/Y",
+        "unit": "mdps",
+        "value": 2,
+        "doc": "Lightning Board IMU Gyroscope Data. (y axis)",
+        "desc": "The IMU Gyroscope Data on the Lightning Board."
+      },
+      {
+        "name": "Lightning/IMU/Gyro/Z",
+        "unit": "mdps",
+        "value": 3,
+        "doc": "Lightning Board IMU Gyroscope Data. (z axis)",
         "desc": "The IMU Gyroscope Data on the Lightning Board."
       }
     ],
@@ -191,14 +211,24 @@
     ],
     "fields": [
       {
-        "name": "Lightning/LightningSensor/Data",
+        "name": "Lightning/LightningSensor/Interrupt",
         "unit": "",
-        "values": [
-          1,
-          2,
-          3
-        ],
-        "doc": "Lightning Board Lightning Sensor Information.",
+        "value": 1,
+        "doc": "Lightning Board Lightning Sensor Information. (interrupt)",
+        "desc": "The Lightning Board Lightning Sensor Data."
+      },
+      {
+        "name": "Lightning/LightningSensor/Distance",
+        "unit": "",
+        "value": 2,
+        "doc": "Lightning Board Lightning Sensor Information. (distance)",
+        "desc": "The Lightning Board Lightning Sensor Data."
+      },
+      {
+        "name": "Lightning/LightningSensor/Energy",
+        "unit": "",
+        "value": 3,
+        "doc": "Lightning Board Lightning Sensor Information. (energy)",
         "desc": "The Lightning Board Lightning Sensor Data."
       }
     ],
@@ -260,14 +290,24 @@
     ],
     "fields": [
       {
-        "name": "Lightning/Magnometer/Data",
+        "name": "Lightning/Magnometer/X",
         "unit": "milligauss",
-        "values": [
-          1,
-          2,
-          3
-        ],
-        "doc": "Lightning Board Magnometer Sensor Information.",
+        "value": 1,
+        "doc": "Lightning Board Magnometer Sensor Information. (x axis)",
+        "desc": "The Lightning Board Magnometer Sensor Data."
+      },
+      {
+        "name": "Lightning/Magnometer/Y",
+        "unit": "milligauss",
+        "value": 2,
+        "doc": "Lightning Board Magnometer Sensor Information. (y axis)",
+        "desc": "The Lightning Board Magnometer Sensor Data."
+      },
+      {
+        "name": "Lightning/Magnometer/Z",
+        "unit": "milligauss",
+        "value": 3,
+        "doc": "Lightning Board Magnometer Sensor Information. (z axis)",
         "desc": "The Lightning Board Magnometer Sensor Data."
       }
     ],
@@ -290,9 +330,7 @@
       {
         "name": "Lightning/Pulse/Count",
         "unit": "",
-        "values": [
-          1
-        ],
+        "value": 1,
         "doc": "Number of times the lightning pulse has been sent.",
         "desc": ""
       }
@@ -329,36 +367,28 @@
         "unit": "",
         "doc": "What caused the last crash",
         "desc": "HARDFAULT=1,PANIC=2,DEFMT_PANIC=3",
-        "values": [
-          1
-        ]
+        "value": 1
       },
       {
         "name": "Lightning/Crash/Count",
         "unit": "",
         "doc": "Crashes since the Lightning board last ran 10 s without crashing",
         "desc": "Goes up during a boot loop. Saturates at 255",
-        "values": [
-          2
-        ]
+        "value": 2
       },
       {
         "name": "Lightning/Crash/Line",
         "unit": "",
         "doc": "Source line of the panic",
         "desc": "0 for a HardFault or a defmt panic",
-        "values": [
-          3
-        ]
+        "value": 3
       },
       {
         "name": "Lightning/Crash/Detail",
         "unit": "",
         "doc": "Program Counter (PC) for a HardFault, or a hash of the source file path for a panic",
         "desc": "The file hash is FNV-1a of a filepath (ex. lightning/src/can.rs)",
-        "values": [
-          4
-        ]
+        "value": 4
       }
     ]
   }

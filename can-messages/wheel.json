@@ -15,9 +15,7 @@
         "name": "Wheel/Buttons/button_id",
         "unit": "",
         "doc": "The ID of the pushed button",
-        "values": [
-          1
-        ]
+        "value": 1
       }
     ]
   },
@@ -58,9 +56,7 @@
         "name": "Wheel/Dial/switch_id",
         "unit": "",
         "doc": "The ID the dial is currently on",
-        "values": [
-          1
-        ]
+        "value": 1
       }
     ],
     "sim_freq": 500

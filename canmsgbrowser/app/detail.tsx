@@ -8,7 +8,7 @@ import { CopyGrafanaSqlButton } from "@/components/copy-grafana-sql"
  */
 export interface HighlightState {
   messageId: string;
-  values: number[];
+  value?: number;
   valuesInTopic?: number[];
 }
 
@@ -44,7 +44,7 @@ const CanPointDetails = ({ point, anchorId, msgKey, index, highlightState }: Can
       highlightState.messageId === msgKey
         ? highlightState.valuesInTopic?.includes(index + 1)
           ? 'bg-red-50 border-2 border-red-400'
-          : highlightState.values.includes(index + 1)
+          : highlightState.value === index + 1
             ? 'bg-blue-50 border-2 border-blue-400'
             : 'border-2'
         : 'border-2'
@@ -159,9 +159,9 @@ const NetFieldItem = ({ field, msgKey, onMouseEnter, onMouseLeave }: NetFieldIte
         </div>
       )}
       <div className="flex flex-wrap gap-2 mt-2">
-        {field.values && field.values.length > 0 && (
+        {field.value !== undefined && (
           <div className="px-2 py-1 bg-blue-50 border border-blue-200 text-blue-700 rounded-md text-sm">
-            Values: {field.values.join(', ')}
+            Value: {field.value}
           </div>
         )}
         {valuesInTopic && (
@@ -185,7 +185,6 @@ const MessageCard = ({
 }) => {
   const [highlightState, setHighlightState] = useState<HighlightState>({
     messageId: '',
-    values: [],
   });
 
   const anchor = msgAnchor(filename, msg.id, msgIdx);
@@ -193,13 +192,13 @@ const MessageCard = ({
   const handleNetFieldHover = (field: NetFieldV2, msgKey: string) => {
     setHighlightState({
       messageId: msgKey,
-      values: field.values ?? [],
+      value: field.value,
       valuesInTopic: getValuesInTopic(field.name),
     });
   };
 
   const handleNetFieldLeave = () => {
-    setHighlightState({ messageId: '', values: [] });
+    setHighlightState({ messageId: '' });
   };
 
   return (
