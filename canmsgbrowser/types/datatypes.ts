@@ -59,5 +59,4 @@ export interface CanMsgV2 {
     is_ext?: boolean;
     sim_freq?: number;
     bidir_mode?: string;
-    clients?: number[];
 }

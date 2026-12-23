@@ -4,7 +4,7 @@ import { FieldCard } from "@/components/field-card"
 
 const fieldsData = [
   {
-    name: "Calypso/Bidir/State/FirstOff/A",
+    name: "CMD_STATE/FirstOff/A",
     unit: "Z",
     sim: {
       min: 1,
@@ -24,7 +24,7 @@ const fieldsData = [
     ]
   },
   {
-    name: "Calypso/Bidir/State/FirstOff/B",
+    name: "CMD_STATE/FirstOff/B",
     unit: "G",
     sim: {
       min: 1,
@@ -44,7 +44,7 @@ const fieldsData = [
     ]
   },
   {
-    name: "Calypso/Bidir/State/FirstOff/C",
+    name: "CMD_STATE/FirstOff/C",
     unit: "G",
     sim: {
       min: 1,

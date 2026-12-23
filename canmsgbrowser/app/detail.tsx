@@ -236,12 +236,6 @@ const MessageCard = ({
               <span className="font-mono">{msg.bidir_mode}</span>
             </>
           )}
-          {msg.clients && msg.clients.length > 0 && (
-            <>
-              <span className="font-medium">Clients:</span>
-              <span className="font-mono">{msg.clients.join(", ")}</span>
-            </>
-          )}
           {msg.is_ext && (
             <>
               <span className="font-medium">Extended:</span>
