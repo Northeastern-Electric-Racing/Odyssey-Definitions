@@ -47,7 +47,7 @@
     get the C type of each field variable (ex. uint16_t)
 -#}
 {% macro field_type(points, field) -%}
-    {% set point = points[field["values"][0] - 1] -%}
+    {% set point = points[field["value"] - 1] -%}
     {{ c_int_type(point.size, point.signed) -}}
 {% endmacro -%}
 

@@ -77,7 +77,7 @@ pub struct NetField {
     pub unit: String,
     pub doc: String,
     pub desc: Option<String>,
-    pub values: Vec<usize>,
+    pub value: usize,
 }
 
 /**

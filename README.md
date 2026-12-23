@@ -24,7 +24,7 @@ For example:
       {
         "name": "The/Topic/Name",
         "unit": "unit_here",
-        "values": []
+        "value": 1
       },
       {
         ...
@@ -79,7 +79,7 @@ Within the `fields` member of a Message object, there is a list of NetField obje
 - `unit`, string of the unit of the data, e.g. `mph`
 - `doc`, a short string with a human readable info about the topic
 - `desc` (optional), longer warnings and notes about a topic
-- `values`, a list of correlated Points to be sent with the Field. **Note that Points are indexed by 1, and out-of-bounds indices will cause build failure**
+- `value`, the index of the single Point to be sent with the Field. **Note that Points are indexed by 1, and out-of-bounds indices will cause build failure**. If multiple Points should be published (e.g. x/y/z axes), make a separate NetField for each, e.g. `IMU/Accel/X`, `IMU/Accel/Y`, `IMU/Accel/Z`
 
 
 #### Point
@@ -122,9 +122,9 @@ Messages should follow these rules:
 - Make the topic of an Encodable CAN Message be `"CMD_STATE/{key}/{field_name}"`
 
 Fields should follow these rules:
-- To correlate CAN Points with a NetField, specify the indices of the points (**indexed from one (1)**) in the Field's `values` member
+- To correlate a CAN Point with a NetField, specify the index of the point (**indexed from one (1)**) in the Field's `value` member. Each NetField carries exactly one Point
 - To emplace the value of a CAN Point in the `name` of a NetField at runtime (i.e. in-topic naming), enclose the relevant point in curly braces in the name. Ex. `"name": "Hello/{1}/World/{2}/Status"`
-- The Points referenced by the `values` member should not be out-of-bounds. Ex. if the Message contains 3 points, the only valid elements in `values` would be 1, 2, or 3
+- The Point referenced by the `value` member should not be out-of-bounds. Ex. if the Message contains 3 points, the only valid `value`s would be 1, 2, or 3
 - The above also goes for possible indices in the `name` field  
 
 Points should follow these rules:

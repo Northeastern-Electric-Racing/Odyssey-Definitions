@@ -20,7 +20,7 @@ The template is divided into four major sections:
 | Pattern | Purpose |
 |---|---|
 | `{% set ns = namespace(has_defaults=false) %}` | Jinja2's scoping workaround — lets a flag set inside a loop be visible outside it |
-| `msg.points[v - 1]` | Dereferences the 1-indexed `values` list from a NetField back to its Point, so the field table can inline the point's size/type without a separate loop |
+| `msg.points[v - 1]` | Dereferences the 1-indexed `value` of a NetField back to its Point, so the field table can inline the point's size/type without a separate loop |
 | `selectattr("parse", "ne", false)` | Filters out padding points when counting active signals |
 | `pt.formatter.key == "divide"` | Renders formatters like `divide(10)` vs just a raw key name |
 

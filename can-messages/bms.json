@@ -47,17 +47,13 @@
         "unit": "",
         "doc": "The system state",
         "desc": "BOOT=0,READY=1,CHARGING=2,BALANCING=3,FAULTED=4",
-        "values": [
-          1
-        ]
+        "value": 1
       },
       {
         "name": "BMS/Status/Temp_Average",
         "unit": "C",
         "doc": "Average of all thermistor readings",
-        "values": [
-          2
-        ]
+        "value": 2
       }
     ],
     "sim_freq": 700
@@ -165,58 +161,44 @@
         "name": "BMS/Cells/Volts_High_Value",
         "unit": "V",
         "doc": "The highest voltage cell value",
-        "values": [
-          1
-        ]
+        "value": 1
       },
       {
         "name": "BMS/Cells/Volts_High_Chip",
         "unit": "",
         "doc": "The highest voltage cell chip #",
-        "values": [
-          2
-        ]
+        "value": 2
       },
       {
         "name": "BMS/Cells/Volts_High_Cell",
         "unit": "",
         "doc": "The highest voltage cell #",
         "desc": "Zero indexed within the chip",
-        "values": [
-          3
-        ]
+        "value": 3
       },
       {
         "name": "BMS/Cells/Volts_Low_Value",
         "unit": "V",
         "doc": "The lowest voltage cell value",
-        "values": [
-          4
-        ]
+        "value": 4
       },
       {
         "name": "BMS/Cells/Volts_Low_Chip",
         "unit": "",
         "doc": "The lowest voltage cell chip #",
-        "values": [
-          5
-        ]
+        "value": 5
       },
       {
         "name": "BMS/Cells/Volts_Low_Cell",
         "unit": "",
         "doc": "The lowest voltage cell #",
-        "values": [
-          6
-        ]
+        "value": 6
       },
       {
         "name": "BMS/Cells/Volts_Avg_Value",
         "unit": "V",
         "doc": "The average voltage of all cells",
-        "values": [
-          7
-        ]
+        "value": 7
       }
     ],
     "sim_freq": 700
@@ -324,57 +306,43 @@
         "name": "BMS/Cells/Temp_High_Value",
         "unit": "C",
         "doc": "The highest temperature cell value",
-        "values": [
-          1
-        ]
+        "value": 1
       },
       {
         "name": "BMS/Cells/Temp_High_Cell",
         "unit": "",
         "doc": "The highest temperature cell #",
-        "values": [
-          2
-        ]
+        "value": 2
       },
       {
         "name": "BMS/Cells/Temp_High_Chip",
         "unit": "",
         "doc": "The highest temperature cell chip #",
-        "values": [
-          3
-        ]
+        "value": 3
       },
       {
         "name": "BMS/Cells/Temp_Low_Value",
         "unit": "C",
         "doc": "The lowest temperature cell value",
-        "values": [
-          4
-        ]
+        "value": 4
       },
       {
         "name": "BMS/Cells/Temp_Low_Cell",
         "unit": "",
         "doc": "The lowest temperature cell #",
-        "values": [
-          5
-        ]
+        "value": 5
       },
       {
         "name": "BMS/Cells/Temp_Low_Chip",
         "unit": "",
         "doc": "The lowest temperature cell chip #",
-        "values": [
-          6
-        ]
+        "value": 6
       },
       {
         "name": "BMS/Cells/Temp_Avg_Value",
         "unit": "C",
         "doc": "The average temperature of all cells",
-        "values": [
-          7
-        ]
+        "value": 7
       }
     ],
     "sim_freq": 700
@@ -449,41 +417,31 @@
         "name": "BMS/Segment_Temp/0",
         "unit": "C",
         "doc": "Average temperature of first segment",
-        "values": [
-          1
-        ]
+        "value": 1
       },
       {
         "name": "BMS/Segment_Temp/1",
         "unit": "C",
         "doc": "Average temperature of second segment",
-        "values": [
-          2
-        ]
+        "value": 2
       },
       {
         "name": "BMS/Segment_Temp/2",
         "unit": "C",
         "doc": "Average temperature of third segment",
-        "values": [
-          3
-        ]
+        "value": 3
       },
       {
         "name": "BMS/Segment_Temp/3",
         "unit": "C",
         "doc": "Average temperature of fourth segment",
-        "values": [
-          4
-        ]
+        "value": 4
       },
       {
         "name": "BMS/Segment_Temp/4",
         "unit": "C",
         "doc": "Average temperature of fifth segment",
-        "values": [
-          5
-        ]
+        "value": 5
       }
     ],
     "sim_freq": 700
@@ -523,40 +481,30 @@
         "name": "BMS/Segment_Comms/State",
         "unit": "",
         "doc": "Current IsoSPI state",
-        "values": [
-          1
-        ]
+        "value": 1
       },
       {
         "name": "BMS/Segment_Comms/Break_Location",
         "unit": "",
         "doc": "Detected break location",
-        "values": [
-          2
-        ]
+        "value": 2
       },
       {
         "name": "BMS/Segment_Comms/Verification_Attempts",
         "unit": "",
         "doc": "Number of required recovery verification attempts",
-        "values": [
-          3
-        ]
+        "value": 3
       },
       {
         "name": "BMS/Segment_Comms/Recovery_Successful",
         "unit": "",
         "doc": "IsoSPI recovery completed successfully",
-        "values": [
-          4
-        ]
+        "value": 4
       },
       {
         "name": "BMS/Segment_Comms/Extra",
         "unit": "",
-        "values": [
-          5
-        ],
+        "value": 5,
         "doc": "Reserved",
         "desc": ""
       }
@@ -748,88 +696,66 @@
         "name": "BMS/Faults/Critical/DCL_Enforce",
         "unit": "",
         "doc": "DCL not being obeyed",
-        "values": [
-          1
-        ]
+        "value": 1
       },
       {
         "name": "BMS/Faults/Critical/CCL_Enforce",
         "unit": "",
         "doc": "CCL is not being obeyed",
-        "values": [
-          2
-        ]
+        "value": 2
       },
       {
         "name": "BMS/Faults/Critical/Cell_Voltage_Low",
         "unit": "",
         "doc": "Cell voltage is low",
-        "values": [
-          3
-        ]
+        "value": 3
       },
       {
         "name": "BMS/Faults/Critical/Cell_Voltage_High",
         "unit": "",
         "doc": "Cell voltage is high",
-        "values": [
-          4
-        ]
+        "value": 4
       },
       {
         "name": "BMS/Faults/Critical/Charging_Voltage_High",
         "unit": "",
         "doc": "Voltage when charging is high",
-        "values": [
-          5
-        ]
+        "value": 5
       },
       {
         "name": "BMS/Faults/Critical/Pack_too_hot",
         "unit": "",
         "doc": "Pack is too hot",
-        "values": [
-          6
-        ]
+        "value": 6
       },
       {
         "name": "BMS/Faults/Critical/High_die_temp",
         "unit": "",
         "doc": "Die temp ts too high",
-        "values": [
-          7
-        ]
+        "value": 7
       },
       {
         "name": "BMS/Faults/Non-Critical/Segment_Comms_fault",
         "unit": "",
         "doc": "Lost communications with segments",
-        "values": [
-          8
-        ]
+        "value": 8
       },
       {
         "name": "BMS/Faults/Non-Critical/HV_Plate_Comms_Fault",
         "unit": "",
         "doc": "Lost communications with HV Plate",
-        "values": [
-          9
-        ]
+        "value": 9
       },
       {
         "name": "BMS/Faults/Critical/Cell_open_wire",
         "unit": "",
         "doc": "Open wire detected on one or more cells",
-        "values": [
-          10
-        ]
+        "value": 10
       },
       {
         "name": "BMS/Faults/Non-Critical/Extra",
         "unit": "",
-        "values": [
-          11
-        ],
+        "value": 11,
         "doc": "Reserved",
         "desc": ""
       }
@@ -925,49 +851,37 @@
         "name": "BMS/Segment_Volt/0",
         "unit": "V",
         "doc": "Average voltage of first segment",
-        "values": [
-          1
-        ]
+        "value": 1
       },
       {
         "name": "BMS/Segment_Volt/1",
         "unit": "V",
         "doc": "Average voltage of second segment",
-        "values": [
-          2
-        ]
+        "value": 2
       },
       {
         "name": "BMS/Segment_Volt/2",
         "unit": "V",
         "doc": "Average voltage of third segment",
-        "values": [
-          3
-        ]
+        "value": 3
       },
       {
         "name": "BMS/Segment_Volt/3",
         "unit": "V",
         "doc": "Average voltage of fourth segment",
-        "values": [
-          4
-        ]
+        "value": 4
       },
       {
         "name": "BMS/Segment_Volt/4",
         "unit": "V",
         "doc": "Average voltage of fifth segment",
-        "values": [
-          5
-        ]
+        "value": 5
       },
       {
         "name": "BMS/Segment_Volt/Extra",
         "unit": "",
         "doc": "Reserved",
-        "values": [
-          6
-        ]
+        "value": 6
       }
     ],
     "sim_freq": 700
@@ -1061,49 +975,37 @@
         "name": "BMS/Segment_Total_Volt/0",
         "unit": "V",
         "doc": "Total voltage of first segment",
-        "values": [
-          1
-        ]
+        "value": 1
       },
       {
         "name": "BMS/Segment_Total_Volt/1",
         "unit": "V",
         "doc": "Total voltage of second segment",
-        "values": [
-          2
-        ]
+        "value": 2
       },
       {
         "name": "BMS/Segment_Total_Volt/2",
         "unit": "V",
         "doc": "Total voltage of third segment",
-        "values": [
-          3
-        ]
+        "value": 3
       },
       {
         "name": "BMS/Segment_Total_Volt/3",
         "unit": "V",
         "doc": "Total voltage of fourth segment",
-        "values": [
-          4
-        ]
+        "value": 4
       },
       {
         "name": "BMS/Segment_Total_Volt/4",
         "unit": "V",
         "doc": "Total voltage of fifth segment",
-        "values": [
-          5
-        ]
+        "value": 5
       },
       {
         "name": "BMS/Segment_Total_Volt/Extra",
         "unit": "",
         "doc": "Reserved",
-        "values": [
-          6
-        ]
+        "value": 6
       }
     ],
     "sim_freq": 700
@@ -1197,49 +1099,37 @@
         "name": "BMS/Segment_Delta_Volt/0",
         "unit": "V",
         "doc": "Delta voltage of first segment",
-        "values": [
-          1
-        ]
+        "value": 1
       },
       {
         "name": "BMS/Segment_Delta_Volt/1",
         "unit": "V",
         "doc": "Delta voltage of second segment",
-        "values": [
-          2
-        ]
+        "value": 2
       },
       {
         "name": "BMS/Segment_Delta_Volt/2",
         "unit": "V",
         "doc": "Delta voltage of third segment",
-        "values": [
-          3
-        ]
+        "value": 3
       },
       {
         "name": "BMS/Segment_Delta_Volt/3",
         "unit": "V",
         "doc": "Delta voltage of fourth segment",
-        "values": [
-          4
-        ]
+        "value": 4
       },
       {
         "name": "BMS/Segment_Delta_Volt/4",
         "unit": "V",
         "doc": "Delta voltage of fifth segment",
-        "values": [
-          5
-        ]
+        "value": 5
       },
       {
         "name": "BMS/Segment_Delta_Volt/Extra",
         "unit": "",
         "doc": "Reserved",
-        "values": [
-          6
-        ]
+        "value": 6
       }
     ],
     "sim_freq": 700
@@ -1274,33 +1164,25 @@
         "name": "BMS/Debug/Spare0",
         "unit": "",
         "doc": "Internal",
-        "values": [
-          1
-        ]
+        "value": 1
       },
       {
         "name": "BMS/Debug/Spare1",
         "unit": "",
         "doc": "Internal",
-        "values": [
-          2
-        ]
+        "value": 2
       },
       {
         "name": "BMS/Debug/Spare2",
         "unit": "",
         "doc": "Internal",
-        "values": [
-          3
-        ]
+        "value": 3
       },
       {
         "name": "BMS/Debug/Spare3",
         "unit": "",
         "doc": "Internal",
-        "values": [
-          4
-        ]
+        "value": 4
       }
     ],
     "sim_freq": 700
@@ -1361,25 +1243,19 @@
         "unit": "",
         "doc": "Whether the timer is starting or stopping",
         "desc": "0=TIMER_STOPPED,1=TIMER_STARTED,2=TIMER_EXPIRED",
-        "values": [
-          1
-        ]
+        "value": 1
       },
       {
         "name": "BMS/Fault_Timer/Code",
         "unit": "",
         "doc": "The fault code timer began for",
-        "values": [
-          2
-        ]
+        "value": 2
       },
       {
         "name": "BMS/Fault_Timer/Value",
         "unit": "",
         "doc": "The value evaluated to trigger fault",
-        "values": [
-          3
-        ]
+        "value": 3
       }
     ],
     "sim_freq": 700
@@ -1461,30 +1337,34 @@
     ],
     "fields": [
       {
-        "name": "BMS/Version/Tag",
-        "unit": "major.minor.patch",
-        "doc": "The version tag deployed",
-        "values": [
-          1,
-          2,
-          3
-        ]
+        "name": "BMS/Version/Major",
+        "unit": "",
+        "doc": "The version tag deployed (major)",
+        "value": 1
+      },
+      {
+        "name": "BMS/Version/Minor",
+        "unit": "",
+        "doc": "The version tag deployed (minor)",
+        "value": 2
+      },
+      {
+        "name": "BMS/Version/Patch",
+        "unit": "",
+        "doc": "The version tag deployed (patch)",
+        "value": 3
       },
       {
         "name": "BMS/Version/Dirty",
         "unit": "bool",
         "doc": "Whether the working tree was dirty",
-        "values": [
-          4
-        ]
+        "value": 4
       },
       {
         "name": "BMS/Version/LocalCommit",
         "unit": "bool",
         "doc": "Whether local-only commits were deployed",
-        "values": [
-          5
-        ]
+        "value": 5
       }
     ],
     "sim_freq": 1000
@@ -1523,18 +1403,14 @@
         "name": "BMS/Version/ShortHash",
         "unit": "hash",
         "doc": "Hash of the deployed code",
-        "values": [
-          1
-        ]
+        "value": 1
       },
       {
         "name": "BMS/Version/AuthorHash",
         "unit": "hash",
         "doc": "Hash of the authors most recent commit",
         "desc": "Used to see who deployed the code",
-        "values": [
-          2
-        ]
+        "value": 2
       }
     ],
     "sim_freq": 1000
@@ -1570,36 +1446,28 @@
         "unit": "",
         "doc": "What caused the last crash",
         "desc": "HARDFAULT=1,PANIC=2,DEFMT_PANIC=3",
-        "values": [
-          1
-        ]
+        "value": 1
       },
       {
         "name": "BMS/Crash/Count",
         "unit": "",
         "doc": "Crashes since the BMS last ran 10 s without crashing",
         "desc": "Goes up during a boot loop. Saturates at 255",
-        "values": [
-          2
-        ]
+        "value": 2
       },
       {
         "name": "BMS/Crash/Line",
         "unit": "",
         "doc": "Source line of the panic",
         "desc": "0 for a HardFault or a defmt panic",
-        "values": [
-          3
-        ]
+        "value": 3
       },
       {
         "name": "BMS/Crash/Detail",
         "unit": "",
         "doc": "Program Counter (PC) for a HardFault, or a hash of the source file path for a panic",
         "desc": "The file hash is FNV-1a of a filepath (ex. shepherd-3/src/can.rs)",
-        "values": [
-          4
-        ]
+        "value": 4
       }
     ]
   },
@@ -1623,17 +1491,13 @@
         "name": "BMS/PerCell/OverflowID",
         "unit": "can_id",
         "doc": "The CAN ID that overflowed",
-        "values": [
-          1
-        ]
+        "value": 1
       },
       {
         "name": "BMS/PerCell/OverflowCount",
         "unit": "",
         "doc": "The number of times any overflow occured",
-        "values": [
-          2
-        ]
+        "value": 2
       }
     ]
   },
@@ -1837,73 +1701,55 @@
         "name": "BMS/PerCell/Alpha/{4}/Therms/{5}",
         "unit": "C",
         "doc": "Therm temperature",
-        "values": [
-          1
-        ]
+        "value": 1
       },
       {
         "name": "BMS/PerCell/Alpha/{4}/Volts/{5}",
         "unit": "V",
         "doc": "Cell voltage",
-        "values": [
-          2
-        ]
+        "value": 2
       },
       {
         "name": "BMS/PerCell/Alpha/{4}/Volts/{6}",
         "unit": "V",
         "doc": "Cell voltage",
-        "values": [
-          3
-        ]
+        "value": 3
       },
       {
         "name": "BMS/PerCell/Alpha/{4}/Burning/{5}",
         "unit": "",
         "doc": "Whether cell is burning",
-        "values": [
-          7
-        ]
+        "value": 7
       },
       {
         "name": "BMS/PerCell/Alpha/{4}/Burning/{6}",
         "unit": "",
         "doc": "Whether cell is burning",
-        "values": [
-          8
-        ]
+        "value": 8
       },
       {
         "name": "BMS/PerCell/Alpha/{4}/CvS/{5}",
         "unit": "",
         "doc": "Whether C and S ADCs read too different",
-        "values": [
-          9
-        ]
+        "value": 9
       },
       {
         "name": "BMS/PerCell/Alpha/{4}/CvS/{6}",
         "unit": "",
         "doc": "Whether C and S ADCs read too different",
-        "values": [
-          10
-        ]
+        "value": 10
       },
       {
         "name": "BMS/PerCell/Alpha/{4}/OW/{5}",
         "unit": "",
-        "values": [
-          11
-        ],
+        "value": 11,
         "doc": "Whether an open wire is detected on the cell",
         "desc": ""
       },
       {
         "name": "BMS/PerCell/Alpha/{4}/OW/{6}",
         "unit": "",
-        "values": [
-          12
-        ],
+        "value": 12,
         "doc": "Whether an open wire is detected on the cell",
         "desc": ""
       }
@@ -2110,73 +1956,55 @@
         "name": "BMS/PerCell/Beta/{4}/Therms/{5}",
         "unit": "C",
         "doc": "Therm temperature",
-        "values": [
-          1
-        ]
+        "value": 1
       },
       {
         "name": "BMS/PerCell/Beta/{4}/Volts/{5}",
         "unit": "V",
         "doc": "Cell voltage",
-        "values": [
-          2
-        ]
+        "value": 2
       },
       {
         "name": "BMS/PerCell/Beta/{4}/Volts/{6}",
         "unit": "V",
         "doc": "Cell voltage",
-        "values": [
-          3
-        ]
+        "value": 3
       },
       {
         "name": "BMS/PerCell/Beta/{4}/Burning/{5}",
         "unit": "",
         "doc": "Whether cell is burning",
-        "values": [
-          7
-        ]
+        "value": 7
       },
       {
         "name": "BMS/PerCell/Beta/{4}/Burning/{6}",
         "unit": "",
         "doc": "Whether cell is burning",
-        "values": [
-          8
-        ]
+        "value": 8
       },
       {
         "name": "BMS/PerCell/Beta/{4}/CvS/{5}",
         "unit": "",
         "doc": "Whether C and S ADCs read too different",
-        "values": [
-          9
-        ]
+        "value": 9
       },
       {
         "name": "BMS/PerCell/Beta/{4}/CvS/{6}",
         "unit": "",
         "doc": "Whether C and S ADCs read too different",
-        "values": [
-          10
-        ]
+        "value": 10
       },
       {
         "name": "BMS/PerCell/Beta/{4}/OW/{5}",
         "unit": "",
-        "values": [
-          11
-        ],
+        "value": 11,
         "doc": "Whether an open wire is detected on the cell",
         "desc": ""
       },
       {
         "name": "BMS/PerCell/Beta/{4}/OW/{6}",
         "unit": "",
-        "values": [
-          12
-        ],
+        "value": 12,
         "doc": "Whether an open wire is detected on the cell",
         "desc": ""
       }
@@ -2263,17 +2091,13 @@
         "name": "BMS/PerCell/Alpha/{3}/S_Volts/{4}",
         "unit": "V",
         "doc": "S ADC cell voltage",
-        "values": [
-          1
-        ]
+        "value": 1
       },
       {
         "name": "BMS/PerCell/Alpha/{3}/S_Volts/{5}",
         "unit": "V",
         "doc": "S ADC cell voltage",
-        "values": [
-          2
-        ]
+        "value": 2
       }
     ],
     "sim_freq": 35
@@ -2358,17 +2182,13 @@
         "name": "BMS/PerCell/Beta/{3}/S_Volts/{4}",
         "unit": "V",
         "doc": "S ADC cell voltage",
-        "values": [
-          1
-        ]
+        "value": 1
       },
       {
         "name": "BMS/PerCell/Beta/{3}/S_Volts/{5}",
         "unit": "V",
         "doc": "S ADC cell voltage",
-        "values": [
-          2
-        ]
+        "value": 2
       }
     ],
     "sim_freq": 25
@@ -2631,113 +2451,85 @@
         "name": "BMS/PerCell/Alpha/{1}/DieTemp",
         "unit": "C",
         "doc": "Temperatue of ADBMS die",
-        "values": [
-          2
-        ]
+        "value": 2
       },
       {
         "name": "BMS/PerCell/Alpha/{1}/VPV",
         "unit": "V",
         "doc": "Positive ADBMS voltage",
-        "values": [
-          3
-        ]
+        "value": 3
       },
       {
         "name": "BMS/PerCell/Alpha/{1}/VMV",
         "unit": "V",
         "doc": "Voltage of S1N to V- of ADBMS",
-        "values": [
-          4
-        ]
+        "value": 4
       },
       {
         "name": "BMS/PerCell/Alpha/{1}/Faults/VA_OV",
         "unit": "",
         "doc": "Whether 5V Analog rail went over",
-        "values": [
-          5
-        ]
+        "value": 5
       },
       {
         "name": "BMS/PerCell/Alpha/{1}/Faults/VA_UV",
         "unit": "",
         "doc": "Whether 5V Analog rail went under",
-        "values": [
-          6
-        ]
+        "value": 6
       },
       {
         "name": "BMS/PerCell/Alpha/{1}/Faults/VD_OV",
         "unit": "",
         "doc": "Whether 3V digital rail went over",
-        "values": [
-          7
-        ]
+        "value": 7
       },
       {
         "name": "BMS/PerCell/Alpha/{1}/Faults/VD_UV",
         "unit": "",
         "doc": "Whether 3V digital rail went under",
-        "values": [
-          8
-        ]
+        "value": 8
       },
       {
         "name": "BMS/PerCell/Alpha/{1}/Faults/VDE",
         "unit": "",
         "doc": "5V supply differed from Vreg by 0.5V+",
-        "values": [
-          9
-        ]
+        "value": 9
       },
       {
         "name": "BMS/PerCell/Alpha/{1}/Faults/VDEL",
         "unit": "",
         "doc": "All 5V supply differed from Vreg by 0.5V+",
-        "values": [
-          10
-        ]
+        "value": 10
       },
       {
         "name": "BMS/PerCell/Alpha/{1}/Faults/SPI",
         "unit": "",
         "doc": "Redundant SPI slave mismatch",
-        "values": [
-          11
-        ]
+        "value": 11
       },
       {
         "name": "BMS/PerCell/Alpha/{1}/Faults/SLEEP",
         "unit": "",
         "doc": "Sleep mode previously occured",
-        "values": [
-          12
-        ]
+        "value": 12
       },
       {
         "name": "BMS/PerCell/Alpha/{1}/Faults/THSD",
         "unit": "",
         "doc": "Thermal shutdown occured/occuring",
-        "values": [
-          13
-        ]
+        "value": 13
       },
       {
         "name": "BMS/PerCell/Alpha/{1}/Faults/TMOD_CHCK",
         "unit": "",
         "doc": "Test mode occured/occuring",
-        "values": [
-          14
-        ]
+        "value": 14
       },
       {
         "name": "BMS/PerCell/Alpha/{1}/Faults/OSC_CHCK",
         "unit": "",
         "doc": "Oscillator drift during ADC conversion detected",
-        "values": [
-          15
-        ]
+        "value": 15
       }
     ],
     "sim_freq": 200
@@ -2862,49 +2654,37 @@
         "name": "BMS/PerCell/Alpha/{2}/Vres",
         "unit": "V",
         "doc": "Vref2 of ADBMS across resistor",
-        "values": [
-          1
-        ]
+        "value": 1
       },
       {
         "name": "BMS/PerCell/Alpha/{2}/Vref2",
         "unit": "V",
         "doc": "3V reference voltage of ADBMS",
-        "values": [
-          3
-        ]
+        "value": 3
       },
       {
         "name": "BMS/PerCell/Alpha/{2}/Vanalog",
         "unit": "V",
         "doc": "Vreg voltage of ADBMS",
-        "values": [
-          4
-        ]
+        "value": 4
       },
       {
         "name": "BMS/PerCell/Alpha/{2}/Vdigital",
         "unit": "V",
         "doc": "Digital in voltage of ADBMS",
-        "values": [
-          5
-        ]
+        "value": 5
       },
       {
         "name": "BMS/PerCell/Alpha/{2}/Faults/OTP1",
         "unit": "",
         "doc": "Single trim error in S-NVM",
-        "values": [
-          6
-        ]
+        "value": 6
       },
       {
         "name": "BMS/PerCell/Alpha/{2}/Faults/OTP2",
         "unit": "",
         "doc": "Multiple trim errors in S-NVM",
-        "values": [
-          7
-        ]
+        "value": 7
       }
     ],
     "sim_freq": 200
@@ -3167,113 +2947,85 @@
         "name": "BMS/PerCell/Beta/{1}/DieTemp",
         "unit": "C",
         "doc": "Temperatue of ADBMS die",
-        "values": [
-          2
-        ]
+        "value": 2
       },
       {
         "name": "BMS/PerCell/Beta/{1}/VPV",
         "unit": "V",
         "doc": "Positive ADBMS voltage",
-        "values": [
-          3
-        ]
+        "value": 3
       },
       {
         "name": "BMS/PerCell/Beta/{1}/VMV",
         "unit": "V",
         "doc": "Voltage of S1N to V- of ADBMS",
-        "values": [
-          4
-        ]
+        "value": 4
       },
       {
         "name": "BMS/PerCell/Beta/{1}/Faults/VA_OV",
         "unit": "",
         "doc": "Whether 5V Analog rail went over",
-        "values": [
-          5
-        ]
+        "value": 5
       },
       {
         "name": "BMS/PerCell/Beta/{1}/Faults/VA_UV",
         "unit": "",
         "doc": "Whether 5V Analog rail went under",
-        "values": [
-          6
-        ]
+        "value": 6
       },
       {
         "name": "BMS/PerCell/Beta/{1}/Faults/VD_OV",
         "unit": "",
         "doc": "Whether 3V digital rail went over",
-        "values": [
-          7
-        ]
+        "value": 7
       },
       {
         "name": "BMS/PerCell/Beta/{1}/Faults/VD_UV",
         "unit": "",
         "doc": "Whether 3V digital rail went under",
-        "values": [
-          8
-        ]
+        "value": 8
       },
       {
         "name": "BMS/PerCell/Beta/{1}/Faults/VDE",
         "unit": "",
         "doc": "5V supply differed from Vreg by 0.5V+",
-        "values": [
-          9
-        ]
+        "value": 9
       },
       {
         "name": "BMS/PerCell/Beta/{1}/Faults/VDEL",
         "unit": "",
         "doc": "All 5V supply differed from Vreg by 0.5V+",
-        "values": [
-          10
-        ]
+        "value": 10
       },
       {
         "name": "BMS/PerCell/Beta/{1}/Faults/SPI",
         "unit": "",
         "doc": "Redundant SPI slave mismatch",
-        "values": [
-          11
-        ]
+        "value": 11
       },
       {
         "name": "BMS/PerCell/Beta/{1}/Faults/SLEEP",
         "unit": "",
         "doc": "Sleep mode previously occured",
-        "values": [
-          12
-        ]
+        "value": 12
       },
       {
         "name": "BMS/PerCell/Beta/{1}/Faults/THSD",
         "unit": "",
         "doc": "Thermal shutdown occured/occuring",
-        "values": [
-          13
-        ]
+        "value": 13
       },
       {
         "name": "BMS/PerCell/Beta/{1}/Faults/TMOD_CHCK",
         "unit": "",
         "doc": "Test mode occured/occuring",
-        "values": [
-          14
-        ]
+        "value": 14
       },
       {
         "name": "BMS/PerCell/Beta/{1}/Faults/OSC_CHCK",
         "unit": "",
         "doc": "Oscillator drift during ADC conversion detected",
-        "values": [
-          15
-        ]
+        "value": 15
       }
     ],
     "sim_freq": 200
@@ -3398,49 +3150,37 @@
         "name": "BMS/PerCell/Beta/{2}/Vres",
         "unit": "V",
         "doc": "Vref2 of ADBMS across resistor",
-        "values": [
-          1
-        ]
+        "value": 1
       },
       {
         "name": "BMS/PerCell/Beta/{2}/Vref2",
         "unit": "V",
         "doc": "3V reference voltage of ADBMS",
-        "values": [
-          3
-        ]
+        "value": 3
       },
       {
         "name": "BMS/PerCell/Beta/{2}/Vanalog",
         "unit": "V",
         "doc": "Vreg voltage of ADBMS",
-        "values": [
-          4
-        ]
+        "value": 4
       },
       {
         "name": "BMS/PerCell/Beta/{2}/Vdigital",
         "unit": "V",
         "doc": "Digital in voltage of ADBMS",
-        "values": [
-          5
-        ]
+        "value": 5
       },
       {
         "name": "BMS/PerCell/Beta/{2}/Faults/OTP1",
         "unit": "",
         "doc": "Single trim error in S-NVM",
-        "values": [
-          6
-        ]
+        "value": 6
       },
       {
         "name": "BMS/PerCell/Beta/{2}/Faults/OTP2",
         "unit": "",
         "doc": "Multiple trim errors in S-NVM",
-        "values": [
-          7
-        ]
+        "value": 7
       }
     ],
     "sim_freq": 200
@@ -3467,9 +3207,7 @@
         "name": "BMS/Control/Fan/DutyCycle",
         "unit": "%",
         "doc": "Duty Cycle of Fan",
-        "values": [
-          1
-        ]
+        "value": 1
       }
     ]
   },
@@ -3547,25 +3285,19 @@
         "name": "BMS/Segment_Onboard_Temps/{1}/OnboardTemp1",
         "unit": "C",
         "doc": "Temp of onboard therm 1",
-        "values": [
-          2
-        ]
+        "value": 2
       },
       {
         "name": "BMS/Segment_Onboard_Temps/{1}/OnboardTemp2",
         "unit": "C",
         "doc": "Temp of onboard therm 2",
-        "values": [
-          3
-        ]
+        "value": 3
       },
       {
         "name": "BMS/Segment_Onboard_Temps/{1}/OnboardTemp3",
         "unit": "C",
         "doc": "Temp of onboard therm 3",
-        "values": [
-          4
-        ]
+        "value": 4
       }
     ],
     "sim_freq": 200
@@ -3585,9 +3317,7 @@
       {
         "name": "BMS/HV_Plate/Precharge",
         "unit": "",
-        "values": [
-          1
-        ],
+        "value": 1,
         "doc": "Indicates whether Precharge is active or not",
         "desc": ""
       }
@@ -3623,18 +3353,14 @@
       {
         "name": "BMS/HV_Plate/Batt_Voltage",
         "unit": "V",
-        "values": [
-          1
-        ],
+        "value": 1,
         "doc": "Batt Voltage",
         "desc": ""
       },
       {
         "name": "BMS/Precharge/TS_Voltage",
         "unit": "V",
-        "values": [
-          2
-        ],
+        "value": 2,
         "doc": "TS Voltage",
         "desc": ""
       }
@@ -3662,9 +3388,7 @@
       {
         "name": "BMS/Segment/{1}/PEC",
         "unit": "",
-        "values": [
-          2
-        ],
+        "value": 2,
         "doc": "PEC error count for segment communication for chip",
         "desc": ""
       }
@@ -3686,9 +3410,7 @@
       {
         "name": "BMS/HV_Plate/PEC",
         "unit": "",
-        "values": [
-          1
-        ],
+        "value": 1,
         "doc": "PEC error count for communications with HV Plate",
         "desc": ""
       }
@@ -3759,41 +3481,31 @@
         "name": "BMS/HV_Plate/Diagnostics/Flags",
         "unit": "",
         "doc": "ADBMS2950 Flags",
-        "values": [
-          1
-        ]
+        "value": 1
       },
       {
         "name": "BMS/HV_Plate/Diagnostics/VREG",
         "unit": "V",
         "doc": "VREG power supply pin",
-        "values": [
-          2
-        ]
+        "value": 2
       },
       {
         "name": "BMS/HV_Plate/Diagnostics/TMP1",
         "unit": "C",
         "doc": "Primary internal temperature",
-        "values": [
-          3
-        ]
+        "value": 3
       },
       {
         "name": "BMS/HV_Plate/Diagnostics/VREF1P25",
         "unit": "V",
         "doc": "VREF1P25 reference pin",
-        "values": [
-          4
-        ]
+        "value": 4
       },
       {
         "name": "BMS/HV_Plate/Diagnostics/OSCCNT",
         "unit": "",
         "doc": "Oscillator count",
-        "values": [
-          5
-        ]
+        "value": 5
       }
     ],
     "sim_freq": 5
@@ -3887,49 +3599,37 @@
         "name": "BMS/HV_Plate/Diagnostics/EPAD",
         "unit": "V",
         "doc": "Exposed pad",
-        "values": [
-          1
-        ]
+        "value": 1
       },
       {
         "name": "BMS/HV_Plate/Diagnostics/VDIG",
         "unit": "V",
         "doc": "Internal digital 3V supply",
-        "values": [
-          2
-        ]
+        "value": 2
       },
       {
         "name": "BMS/HV_Plate/Diagnostics/VDD",
         "unit": "V",
         "doc": "VDD power supply pin",
-        "values": [
-          3
-        ]
+        "value": 3
       },
       {
         "name": "BMS/HV_Plate/Diagnostics/TMP2",
         "unit": "C",
         "doc": "Secondary internal temperature sensor",
-        "values": [
-          4
-        ]
+        "value": 4
       },
       {
         "name": "BMS/HV_Plate/Diagnostics/VDIV",
         "unit": "V",
         "doc": "",
-        "values": [
-          5
-        ]
+        "value": 5
       },
       {
         "name": "BMS/HV_Plate/Diagnostics/Extra",
         "unit": "",
         "doc": "Reserved",
-        "values": [
-          6
-        ]
+        "value": 6
       }
     ],
     "sim_freq": 5
@@ -3953,9 +3653,7 @@
       {
         "name": "BMS/Peripherals/Temperature",
         "unit": "C",
-        "values": [
-          1
-        ],
+        "value": 1,
         "doc": "",
         "desc": ""
       }
@@ -3999,14 +3697,24 @@
     ],
     "fields": [
       {
-        "name": "BMS/Peripherals/IMU/Accelerometer",
+        "name": "BMS/Peripherals/IMU/Accelerometer/X",
         "unit": "mg",
-        "values": [
-          1,
-          2,
-          3
-        ],
-        "doc": "IMU acceleration values (x,y,z).",
+        "value": 1,
+        "doc": "IMU acceleration values (x axis).",
+        "desc": ""
+      },
+      {
+        "name": "BMS/Peripherals/IMU/Accelerometer/Y",
+        "unit": "mg",
+        "value": 2,
+        "doc": "IMU acceleration values (y axis).",
+        "desc": ""
+      },
+      {
+        "name": "BMS/Peripherals/IMU/Accelerometer/Z",
+        "unit": "mg",
+        "value": 3,
+        "doc": "IMU acceleration values (z axis).",
         "desc": ""
       }
     ],
@@ -4073,14 +3781,24 @@
     ],
     "fields": [
       {
-        "name": "BMS/Peripherals/IMU/Gyro",
+        "name": "BMS/Peripherals/IMU/Gyro/X",
         "unit": "mdps",
-        "values": [
-          1,
-          2,
-          3
-        ],
-        "doc": "IMU Gyroscope Reading",
+        "value": 1,
+        "doc": "IMU Gyroscope Reading (x axis)",
+        "desc": ""
+      },
+      {
+        "name": "BMS/Peripherals/IMU/Gyro/Y",
+        "unit": "mdps",
+        "value": 2,
+        "doc": "IMU Gyroscope Reading (y axis)",
+        "desc": ""
+      },
+      {
+        "name": "BMS/Peripherals/IMU/Gyro/Z",
+        "unit": "mdps",
+        "value": 3,
+        "doc": "IMU Gyroscope Reading (z axis)",
         "desc": ""
       }
     ],
@@ -4117,18 +3835,14 @@
       {
         "name": "BMS/Pack/SoC",
         "unit": "%",
-        "values": [
-          1
-        ],
+        "value": 1,
         "doc": "Pack state of charge",
         "desc": ""
       },
       {
         "name": "BMS/Pack/SoC_Drift",
         "unit": "%",
-        "values": [
-          2
-        ],
+        "value": 2,
         "doc": "Pack SoC drift from OCV curve",
         "desc": ""
       }
@@ -4179,45 +3893,35 @@
       {
         "name": "BMS/Shutdown/State",
         "unit": "",
-        "values": [
-          1
-        ],
+        "value": 1,
         "doc": "Current shutdown state",
         "desc": "0=TS ON, 1=TS OFF"
       },
       {
         "name": "BMS/Shutdown/TS_Minus_Sense",
         "unit": "",
-        "values": [
-          2
-        ],
+        "value": 2,
         "doc": "",
         "desc": ""
       },
       {
         "name": "BMS/Shutdown/TS_Plus_Sense",
         "unit": "",
-        "values": [
-          3
-        ],
+        "value": 3,
         "doc": "",
         "desc": ""
       },
       {
         "name": "BMS/Shutdown/Acc_Sense",
         "unit": "",
-        "values": [
-          4
-        ],
+        "value": 4,
         "doc": "",
         "desc": ""
       },
       {
         "name": "BMS/Shutdown/TSIP_Sense",
         "unit": "",
-        "values": [
-          5
-        ],
+        "value": 5,
         "doc": "",
         "desc": ""
       }
@@ -4255,36 +3959,28 @@
       {
         "name": "BMS/HV_Plate_Comms/State",
         "unit": "",
-        "values": [
-          1
-        ],
+        "value": 1,
         "doc": "Current IsoSPI state",
         "desc": ""
       },
       {
         "name": "BMS/HV_Plate_Comms/Verification_Attempts",
         "unit": "",
-        "values": [
-          2
-        ],
+        "value": 2,
         "doc": "Number of required recovery verification attempts",
         "desc": ""
       },
       {
         "name": "BMS/HV_Plate_Comms/Recovery_Successful",
         "unit": "",
-        "values": [
-          3
-        ],
+        "value": 3,
         "doc": "IsoSPI recovery completed successfully",
         "desc": ""
       },
       {
         "name": "BMS/HV_Plate_Comms/Extra",
         "unit": "",
-        "values": [
-          4
-        ],
+        "value": 4,
         "doc": "Reserved",
         "desc": ""
       }
@@ -4310,9 +4006,7 @@
       {
         "name": "BMS/Faults/Critically_Faulted",
         "unit": "",
-        "values": [
-          1
-        ],
+        "value": 1,
         "doc": "If the BMS has a Critical Fault",
         "desc": ""
       }
@@ -4348,18 +4042,14 @@
       {
         "name": "BMS/HV_Plate/Pack_Current",
         "unit": "A",
-        "values": [
-          1
-        ],
+        "value": 1,
         "doc": "",
         "desc": ""
       },
       {
         "name": "BMS/HV_Plate/Shunt_Temp",
         "unit": "C",
-        "values": [
-          2
-        ],
+        "value": 2,
         "doc": "",
         "desc": ""
       }
@@ -4394,18 +4084,14 @@
       {
         "name": "BMS/HV_Plate/ADBMS2950/Batt_Volts",
         "unit": "V",
-        "values": [
-          1
-        ],
+        "value": 1,
         "doc": "Batt volts reported from the ADBMS2950",
         "desc": ""
       },
       {
         "name": "BMS/HV_Plate/ADBMS2950/TS_Volts",
         "unit": "V",
-        "values": [
-          2
-        ],
+        "value": 2,
         "doc": "TS volts reported from the ADBMS2950",
         "desc": ""
       }
@@ -4440,18 +4126,14 @@
       {
         "name": "BMS/HV_Plate/ADBMS2950/Pack_Current",
         "unit": "A",
-        "values": [
-          1
-        ],
+        "value": 1,
         "doc": "Pack Current Reported from ADBMS2950",
         "desc": ""
       },
       {
         "name": "BMS/HV_Plate/ADBMS2950/Shunt_Temp",
         "unit": "A",
-        "values": [
-          2
-        ],
+        "value": 2,
         "doc": "Shunt Temp Reported from ADBMS2950",
         "desc": ""
       }
@@ -4476,9 +4158,7 @@
         "name": "BMS/Control/CellBalancing/PWMDutyCycle",
         "unit": "%",
         "doc": "Current cell balancing PWM duty cycle",
-        "values": [
-          1
-        ]
+        "value": 1
       }
     ]
   }

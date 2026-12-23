@@ -61,34 +61,26 @@
         "name": "BMS/Charging/Voltage",
         "unit": "V",
         "doc": "Voltage to charge to",
-        "values": [
-          1
-        ]
+        "value": 1
       },
       {
         "name": "BMS/Charging/Current",
         "unit": "A",
         "doc": "Current to charge at",
-        "values": [
-          2
-        ]
+        "value": 2
       },
       {
         "name": "BMS/Charging/Control",
         "unit": "",
         "doc": "Whether to charge",
         "desc": "0xFF=no charging",
-        "values": [
-          3
-        ]
+        "value": 3
       },
       {
         "name": "BMS/Charging/UnimplementedData",
         "unit": "",
         "doc": "Reserved",
-        "values": [
-          4
-        ]
+        "value": 4
       }
     ],
     "sim_freq": 700
@@ -229,65 +221,49 @@
         "name": "Charger/Box/Voltage",
         "unit": "V",
         "doc": "Voltage charger detects",
-        "values": [
-          1
-        ]
+        "value": 1
       },
       {
         "name": "Charger/Box/Current",
         "unit": "A",
         "doc": "Current charging at",
-        "values": [
-          2
-        ]
+        "value": 2
       },
       {
         "name": "Charger/Box/F_CommTimeout",
         "unit": "bool",
         "doc": "Communications timeout occured",
-        "values": [
-          4
-        ]
+        "value": 4
       },
       {
         "name": "Charger/Box/F_WrongBatConnection",
         "unit": "bool",
         "doc": "Battery polarity incorrect/open",
-        "values": [
-          5
-        ]
+        "value": 5
       },
       {
         "name": "Charger/Box/F_VoltageWrong",
         "unit": "bool",
         "doc": "Detected voltage out of range",
-        "values": [
-          6
-        ]
+        "value": 6
       },
       {
         "name": "Charger/Box/F_OverTemp",
         "unit": "bool",
         "doc": "Carger overtemperature",
-        "values": [
-          7
-        ]
+        "value": 7
       },
       {
         "name": "Charger/Box/F_HardwareFailure",
         "unit": "bool",
         "doc": "Charger hardware failure",
-        "values": [
-          8
-        ]
+        "value": 8
       },
       {
         "name": "Charger/Box/UnimplementedData",
         "unit": "",
         "doc": "Reserved",
-        "values": [
-          9
-        ]
+        "value": 9
       }
     ],
     "sim_freq": 1000

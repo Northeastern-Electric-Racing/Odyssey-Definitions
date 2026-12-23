@@ -322,9 +322,9 @@
             {% endif %}
           </td>
 
-          {# Which CANPoints feed this field (1-indexed) #}
+          {# Which CANPoint feeds this field (1-indexed) #}
           <td>
-            {% for v in field.get('values', []) %}
+            {% if field.value is defined %}{% set v = field.value %}
               {# Look up the referenced point for a brief inline summary #}
               {% set pt = msg.points[v - 1] %}
               <span class="point-idx">#{{ v }}</span>
@@ -336,8 +336,7 @@
                 {%- endif -%}
                 )
               </span>
-              {% if not loop.last %}<br>{% endif %}
-            {% endfor %}
+            {% endif %}
           </td>
         </tr>
         {% endfor %}
