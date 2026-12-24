@@ -107,8 +107,9 @@ pub struct CANPoint {
     pub endianness: Option<String>,
     #[serde(skip_serializing_if = "Option::is_none")]
     pub formatter: Option<Formatter>,
+    /// Note this default can be reinterpreted into a i32
     #[serde(skip_serializing_if = "Option::is_none")]
-    pub default: Option<f32>,
+    pub default: Option<f64>,
     #[serde(skip_serializing_if = "Option::is_none")]
     pub ieee754_f32: Option<bool>,
     #[serde(skip_serializing_if = "Option::is_none")]
