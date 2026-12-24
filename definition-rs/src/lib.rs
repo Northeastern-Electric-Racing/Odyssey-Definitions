@@ -48,7 +48,7 @@ pub struct CANMsg {
 pub enum BidirMode {
     Oneshot,
     #[default]
-    Broadcast
+    Broadcast,
 }
 
 impl quote::ToTokens for BidirMode {
@@ -150,5 +150,3 @@ pub enum Type {
     #[default]
     Float,
 }
-
-
