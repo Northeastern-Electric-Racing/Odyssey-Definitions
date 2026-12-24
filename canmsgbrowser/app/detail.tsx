@@ -97,6 +97,16 @@ const CanPointDetails = ({ point, anchorId, msgKey, index, highlightState }: Can
             ieee754_f32
           </span>
         )}
+        {point.parse !== false && <span
+          className={`px-2 py-0.5 rounded-full text-xs font-mono ${
+            point.type === 'int'
+              ? 'bg-amber-100 text-amber-800'
+              : 'bg-sky-100 text-sky-800'
+          }`}
+          title="Type Calypso publishes this point as"
+        >
+          {point.type === 'int' ? 'int32' : 'f32'}
+        </span>}
       </div>
       {(point.default !== undefined) && (
         <div className="text-sm text-gray-600 mt-1">

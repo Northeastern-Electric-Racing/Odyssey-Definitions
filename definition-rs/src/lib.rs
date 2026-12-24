@@ -48,8 +48,7 @@ pub struct CANMsg {
 pub enum BidirMode {
     Oneshot,
     #[default]
-    Broadcast,
-    Configuration,
+    Broadcast
 }
 
 impl quote::ToTokens for BidirMode {
@@ -59,9 +58,6 @@ impl quote::ToTokens for BidirMode {
                 quote!(::definition_rs::BidirMode::Broadcast)
             }
             BidirMode::Oneshot => quote!(::definition_rs::BidirMode::Oneshot),
-            BidirMode::Configuration => {
-                panic!("Configuration sendable message is not available yet")
-            }
         };
         tokens.extend(path);
     }
@@ -117,6 +113,8 @@ pub struct CANPoint {
     pub ieee754_f32: Option<bool>,
     #[serde(skip_serializing_if = "Option::is_none")]
     pub sim: Option<Sim>,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub r#type: Option<Type>,
 }
 
 #[derive(JsonSchema, Deserialize, Serialize, Clone, Debug)]
@@ -140,3 +138,16 @@ pub enum Sim {
         options: Vec<[f32; 2]>,
     },
 }
+
+/// The database type
+#[derive(JsonSchema, Deserialize, Serialize, Clone, Copy, Debug, Default, PartialEq)]
+#[serde(rename_all = "lowercase")]
+pub enum Type {
+    /// 32 bit signed integer
+    Int,
+    /// IEEE 754 single precision floating point integer
+    #[default]
+    Float,
+}
+
+
