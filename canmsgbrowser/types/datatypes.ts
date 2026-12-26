@@ -36,6 +36,8 @@ export interface Formatter {
     arg?: number;
 }
 
+export type PointType = "float" | "int";
+
 export interface CanPointV2 {
     size: number;
     name?: string;
@@ -47,6 +49,8 @@ export interface CanPointV2 {
     formatter?: Formatter;
     default?: number;
     ieee754_f32?: boolean;
+    /** Final output type sent by Calypso. Omitted means "float". */
+    type?: PointType;
     sim?: Sim;
 }
 

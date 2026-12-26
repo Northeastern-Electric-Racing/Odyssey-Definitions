@@ -49,7 +49,6 @@ pub enum BidirMode {
     Oneshot,
     #[default]
     Broadcast,
-    Configuration,
 }
 
 impl quote::ToTokens for BidirMode {
@@ -59,9 +58,6 @@ impl quote::ToTokens for BidirMode {
                 quote!(::definition_rs::BidirMode::Broadcast)
             }
             BidirMode::Oneshot => quote!(::definition_rs::BidirMode::Oneshot),
-            BidirMode::Configuration => {
-                panic!("Configuration sendable message is not available yet")
-            }
         };
         tokens.extend(path);
     }
@@ -111,12 +107,15 @@ pub struct CANPoint {
     pub endianness: Option<String>,
     #[serde(skip_serializing_if = "Option::is_none")]
     pub formatter: Option<Formatter>,
+    /// Note this default can be reinterpreted into a i32
     #[serde(skip_serializing_if = "Option::is_none")]
-    pub default: Option<f32>,
+    pub default: Option<f64>,
     #[serde(skip_serializing_if = "Option::is_none")]
     pub ieee754_f32: Option<bool>,
     #[serde(skip_serializing_if = "Option::is_none")]
     pub sim: Option<Sim>,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub r#type: Option<Type>,
 }
 
 #[derive(JsonSchema, Deserialize, Serialize, Clone, Debug)]
@@ -139,4 +138,15 @@ pub enum Sim {
     SimDiscrete {
         options: Vec<[f32; 2]>,
     },
+}
+
+/// The database type
+#[derive(JsonSchema, Deserialize, Serialize, Clone, Copy, Debug, Default, PartialEq)]
+#[serde(rename_all = "lowercase")]
+pub enum Type {
+    /// 32 bit signed integer
+    Int,
+    /// IEEE 754 single precision floating point integer
+    #[default]
+    Float,
 }
