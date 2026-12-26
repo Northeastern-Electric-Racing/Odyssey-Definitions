@@ -96,6 +96,7 @@ Within the `points` member of a NetField object, there is a list of Point object
 - `default_value` (optional, only for Encodable Messages), float representing the default value to be sent before a command is received or when an empty command is received. This is ignored when decoding the Point, and ignored if using bidirectionality profile `oneshot` (`0` by default) 
 - `ieee754_f32` (optional), boolean indicating if the bits in the Point should be interpreted as an IEEE754 32-bit float. **Be sure to endian swap the float before sending!!** (`false` by default)
 - `sim` (optional), the simulation mode for the Point. See below
+- `type` (optional), either `float` or `int` whether to store the value in the telemetry as a 32 bit float or 32 bit signed integer.  Note that **when using fields larger than 16 bits unsigned ** (i.e. a 32 bit unsigned integer) you should be aware that if the value reaches max 32 signed integer it will clamp.  To achieve larger numeric values, use a float at the cost of precision.  (`float` by default)
 
 #### Sim
 Within the `sim` member of a CANPoint object, there is a single sim object.  This object is one of two types, either `sweep` or `enum`.  However these types are implied, not written in the JSON, just use them correctly!
@@ -136,7 +137,7 @@ Points should follow these rules:
 - Maximum size of a sent message (default, aka `"parse": true`), is 32 bits
 - Unsent points (`"parse": false`) should only contain the `size` parameter
 - Sim enum frequencies must add up to 1 or they will not be respected.
-- IEEE754 Float Points must be 32 bits 
+- IEEE754 Float Points must be 32 bits and of type float
 
 In general, use previous examples for most things.
 
