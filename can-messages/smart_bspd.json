@@ -289,14 +289,22 @@
         "size": 16,
         "signed": false,
         "name": "window_max",
-        "c_type": "uint16_t",
-        "parse": true
+        "c_type": "float",
+        "parse": true,
+        "formatter": {
+          "key": "divide",
+          "arg": 1000
+        }
       },
       {
         "size": 16,
         "signed": false,
         "name": "threshold",
-        "c_type": "uint16_t"
+        "c_type": "float",
+        "formatter": {
+          "key": "divide",
+          "arg": 1000
+        }
       }
     ],
     "fields": [
