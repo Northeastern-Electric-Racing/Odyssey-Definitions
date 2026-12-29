@@ -282,33 +282,21 @@
         "size": 16,
         "signed": false,
         "name": "window_min",
-        "c_type": "float",
-        "parse": true,
-        "formatter": {
-          "key": "divide",
-          "arg": 1000
-        }
+        "c_type": "uint16_t",
+        "parse": true
       },
       {
         "size": 16,
         "signed": false,
         "name": "window_max",
-        "c_type": "float",
-        "parse": true,
-        "formatter": {
-          "key": "divide",
-          "arg": 1000
-        }
+        "c_type": "uint16_t",
+        "parse": true
       },
       {
         "size": 16,
         "signed": false,
         "name": "threshold",
-        "c_type": "float",
-        "formatter": {
-          "key": "divide",
-          "arg": 1000
-        }
+        "c_type": "uint16_t"
       }
     ],
     "fields": [
@@ -349,33 +337,21 @@
         "size": 16,
         "signed": false,
         "name": "window_min",
-        "c_type": "float",
-        "parse": true,
-        "formatter": {
-          "key": "divide",
-          "arg": 1000
-        }
+        "c_type": "uint16_t",
+        "parse": true
       },
       {
         "size": 16,
         "signed": false,
         "name": "window_max",
-        "c_type": "float",
-        "parse": true,
-        "formatter": {
-          "key": "divide",
-          "arg": 1000
-        }
+        "c_type": "uint16_t",
+        "parse": true
       },
       {
         "size": 16,
         "signed": false,
         "name": "threshold",
-        "c_type": "float",
-        "formatter": {
-          "key": "divide",
-          "arg": 1000
-        }
+        "c_type": "uint16_t"
       }
     ],
     "fields": [
