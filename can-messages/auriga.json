@@ -381,44 +381,44 @@
         "value": 2
       }
     ]
-    },
-    {
+  },
+  {
     "id": "0x522",
     "desc": "SIC_C_Temperatures",
     "points": [
-    {
+      {
         "size": 16,
         "signed": true,
         "formatter": {
-        "key": "divide",
-        "arg": 10
+          "key": "divide",
+          "arg": 10
         }
-    },
-    {
+      },
+      {
         "size": 16,
         "signed": true,
         "formatter": {
-        "key": "divide",
-        "arg": 10
+          "key": "divide",
+          "arg": 10
         }
-    }
+      }
     ],
     "fields": [
-    {
+      {
         "name": "Auriga/SIC_Temperatures/SIC_C_Low_Temperature",
         "unit": "C",
         "doc": "Temperature of the low-side FET of the C phase",
         "value": 1
-    },
-    {
+      },
+      {
         "name": "Auriga/SIC_Temperatures/SIC_C_High_Temperature",
         "unit": "C",
         "doc": "Temperature of the high-side FET of the C phase",
         "value": 2
-    }
+      }
     ]
-    },
-    {
+  },
+  {
     "id": "0x523",
     "desc": "Temperatures",
     "points": [
