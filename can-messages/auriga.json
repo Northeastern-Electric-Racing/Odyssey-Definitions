@@ -1,456 +1,471 @@
 [
-    {
-        "id": "0x0A0",
-        "desc": "Control_Current",
-        "points": [
-            {
-                "size": 16,
-                "signed": true,
-                "formatter": {
-                    "key": "divide",
-                    "arg": 10
-                }
-            },
-            {
-                "size": 16,
-                "signed": true,
-                "formatter": {
-                    "key": "divide",
-                    "arg": 10
-                }
-            }
-        ],
-        "fields": [
-            {
-                "name": "Control_Current/Q_current",
-                "unit": "A",
-                "doc": "Commanded Q current",
-                "value": 1
-            },
-            {
-                "name": "Control_Current/D_current",
-                "unit": "A",
-                "doc": "Commanded D current",
-                "value": 2
-            }
-        ]
+  {
+    "id": "0x0A0",
+    "desc": "Control_Current",
+    "points": [
+      {
+        "size": 16,
+        "signed": true,
+        "formatter": {
+          "key": "divide",
+          "arg": 10
+        }
+      },
+      {
+        "size": 16,
+        "signed": true,
+        "formatter": {
+          "key": "divide",
+          "arg": 10
+        }
+      }
+    ],
+    "fields": [
+      {
+        "name": "Auriga/Control_Current/Q_current",
+        "unit": "A",
+        "doc": "Commanded Q current",
+        "value": 1
+      },
+      {
+        "name": "Auriga/Control_Current/D_current",
+        "unit": "A",
+        "doc": "Commanded D current",
+        "value": 2
+      }
+    ]
+  },
+  {
+    "id": "0x0A1",
+    "desc": "Limits",
+    "points": [
+      {
+        "size": 16,
+        "signed": false,
+        "formatter": {
+          "key": "divide",
+          "arg": 10
+        }
+      },
+      {
+        "size": 16,
+        "signed": false,
+        "formatter": {
+          "key": "divide",
+          "arg": 10
+        }
+      }
+    ],
+    "fields": [
+      {
+        "name": "Auriga/Limits/DC_Limit",
+        "unit": "A",
+        "doc": "DC current limit",
+        "value": 1
+      },
+      {
+        "name": "Auriga/Limits/Charge_Current_Limit",
+        "unit": "A",
+        "doc": "Regenerative charging current limit",
+        "value": 2
+      }
+    ]
+  },
+  {
+    "id": "0x0A2",
+    "desc": "Drive_Enable",
+    "points": [
+      {
+        "size": 8
+      }
+    ],
+    "fields": [
+      {
+        "name": "Auriga/Drive_Enable/Drive_Enable",
+        "unit": "",
+        "doc": "Commanded drive enable state",
+        "value": 1
+      }
+    ]
+  },
+  {
+    "id": "0x200",
+    "desc": "Auriga_Faults",
+    "points": [
+      {
+        "size": 8
+      },
+      {
+        "size": 8
+      },
+      {
+        "size": 8
+      }
+    ],
+    "fields": [
+      {
+        "name": "Auriga/Faults/Gate_Driver_Fault",
+        "unit": "",
+        "doc": "Indicates a fault tripped by one of the gate drivers",
+        "value": 1
+      },
+      {
+        "name": "Auriga/Faults/Overtemp_Fault",
+        "unit": "",
+        "doc": "Indicates a fault caused by overtemp",
+        "value": 2
+      },
+      {
+        "name": "Auriga/Faults/MCU_Fault",
+        "unit": "",
+        "doc": "Indicates a fault triggered by the MCU",
+        "value": 3
+      }
+    ]
+  },
+  {
+    "id": "0x201",
+    "desc": "Current_Info",
+    "points": [
+      {
+        "size": 16,
+        "signed": true,
+        "formatter": {
+          "key": "divide",
+          "arg": 10
+        }
+      },
+      {
+        "size": 16,
+        "signed": true,
+        "formatter": {
+          "key": "divide",
+          "arg": 10
+        }
+      },
+      {
+        "size": 16,
+        "signed": true,
+        "formatter": {
+          "key": "divide",
+          "arg": 10
+        }
+      },
+      {
+        "size": 16,
+        "signed": true,
+        "formatter": {
+          "key": "divide",
+          "arg": 10
+        }
+      }
+    ],
+    "fields": [
+      {
+        "name": "Auriga/Current_Info/Phase_A_Current",
+        "unit": "A",
+        "doc": "Phase A current",
+        "value": 1
+      },
+      {
+        "name": "Auriga/Current_Info/Phase_B_Current",
+        "unit": "A",
+        "doc": "Phase B current",
+        "value": 2
+      },
+      {
+        "name": "Auriga/Current_Info/Phase_C_Current",
+        "unit": "A",
+        "doc": "Phase C current",
+        "value": 3
+      },
+      {
+        "name": "Auriga/Current_Info/DC_Current",
+        "unit": "A",
+        "doc": "DC current",
+        "value": 4
+      }
+    ]
+  },
+  {
+    "id": "0x202",
+    "desc": "Voltage_Info",
+    "points": [
+      {
+        "size": 16,
+        "signed": true,
+        "formatter": {
+          "key": "divide",
+          "arg": 10
+        }
+      },
+      {
+        "size": 16,
+        "signed": true,
+        "formatter": {
+          "key": "divide",
+          "arg": 10
+        }
+      },
+      {
+        "size": 16,
+        "signed": true,
+        "formatter": {
+          "key": "divide",
+          "arg": 10
+        }
+      },
+      {
+        "size": 16,
+        "signed": true,
+        "formatter": {
+          "key": "divide",
+          "arg": 10
+        }
+      }
+    ],
+    "fields": [
+      {
+        "name": "Auriga/Voltage_Info/Phase_A_Voltage",
+        "unit": "V",
+        "doc": "Phase A Voltage",
+        "value": 1
+      },
+      {
+        "name": "Auriga/Voltage_Info/Phase_B_Voltage",
+        "unit": "V",
+        "doc": "Phase B Voltage",
+        "value": 2
+      },
+      {
+        "name": "Auriga/Voltage_Info/Phase_C_Voltage",
+        "unit": "V",
+        "doc": "Phase C Voltage",
+        "value": 3
+      },
+      {
+        "name": "Auriga/Voltage_Info/DC_Voltage",
+        "unit": "V",
+        "doc": "DC input voltage",
+        "value": 4
+      }
+    ]
+  },
+  {
+    "id": "0x203",
+    "desc": "RPM_Duty_Info",
+    "points": [
+      {
+        "size": 16,
+        "signed": true
+      },
+      {
+        "size": 16,
+        "signed": true,
+        "formatter": {
+          "key": "divide",
+          "arg": 10
+        },
+        "sim": {
+          "min": 0,
+          "max": 359,
+          "inc_min": 0.1,
+          "inc_max": 359
+        }
+      },
+      {
+        "size": 16,
+        "name": "duty_cycle",
+        "signed": true,
+        "formatter": {
+          "key": "divide",
+          "arg": 10
+        },
+        "sim": {
+          "min": -100,
+          "max": 100,
+          "inc_min": 1,
+          "inc_max": 1
+        }
+      }
+    ],
+    "fields": [
+      {
+        "name": "Auriga/RPM_Duty_Info/RPM",
+        "unit": "rpm",
+        "doc": "Motor RPM",
+        "value": 1
+      },
+      {
+        "name": "Auriga/RPM_Duty_Info/Angle",
+        "unit": "degrees",
+        "doc": "Motor Angle",
+        "value": 2
+      },
+      {
+        "name": "Auriga/RPM_Duty_Info/Duty_Cycle",
+        "unit": "%",
+        "doc": "Positive when the inverter is running and negative when it is regenerating",
+        "value": 3
+      }
+    ]
+  },
+  {
+    "id": "0x520",
+    "desc": "SIC_A_Temperatures",
+    "points": [
+      {
+        "size": 16,
+        "signed": true,
+        "formatter": {
+          "key": "divide",
+          "arg": 10
+        }
+      },
+      {
+        "size": 16,
+        "signed": true,
+        "formatter": {
+          "key": "divide",
+          "arg": 10
+        }
+      }
+    ],
+    "fields": [
+      {
+        "name": "Auriga/SIC_Temperatures/SIC_A_Low_Temperature",
+        "unit": "C",
+        "doc": "Temperature of the low-side FET of the A phase",
+        "value": 1
+      },
+      {
+        "name": "Auriga/SIC_Temperatures/SIC_A_High_Temperature",
+        "unit": "C",
+        "doc": "Temperature of the high-side FET of the A phase",
+        "value": 2
+      }
+    ]
+  },
+  {
+    "id": "0x521",
+    "desc": "SIC_B_Temperatures",
+    "points": [
+      {
+        "size": 16,
+        "signed": true,
+        "formatter": {
+          "key": "divide",
+          "arg": 10
+        }
+      },
+      {
+        "size": 16,
+        "signed": true,
+        "formatter": {
+          "key": "divide",
+          "arg": 10
+        }
+      }
+    ],
+    "fields": [
+      {
+        "name": "Auriga/SIC_Temperatures/SIC_B_Low_Temperature",
+        "unit": "C",
+        "doc": "Temperature of the low-side FET of the B phase",
+        "value": 1
+      },
+      {
+        "name": "Auriga/SIC_Temperatures/SIC_B_High_Temperature",
+        "unit": "C",
+        "doc": "Temperature of the high-side FET of the B phase",
+        "value": 2
+      }
+    ]
     },
     {
-        "id": "0x0A1",
-        "desc": "Limits",
-        "points":[
-            {
-                "size": 16,
-                "signed": false,
-                "formatter": {
-                    "key": "divide",
-                    "arg": 10
-                }
-            },
-            {
-                "size": 16,
-                "signed": false,
-                "formatter": {
-                    "key": "divide",
-                    "arg": 10
-                }
-            }
-        ],
-        "fields":[
-            {
-                "name": "Limits/DC_Limit",
-                "unit": "A",
-                "doc": "DC current limit",
-                "value": 1
-            },
-            {
-                "name": "Limits/Charge_Current_Limit",
-                "unit": "A",
-                "doc": "Regenerative charging current limit",
-                "value": 2
-            }
-        ]
+    "id": "0x522",
+    "desc": "SIC_C_Temperatures",
+    "points": [
+    {
+        "size": 16,
+        "signed": true,
+        "formatter": {
+        "key": "divide",
+        "arg": 10
+        }
     },
     {
-        "id": "0x0A2",
-        "desc": "Drive_Enable",
-        "points":[
-            {
-                "size": 8
-            }
-        ],
-        "fields": [
-            {
-                "name": "Drive_Enable/Drive_Enable",
-                "unit": "",
-                "doc": "Commanded drive enable state",
-                "value": 1
-            }
-        ]
-    },
-    {
-        "id": "0x200",
-        "desc": "Auriga_Faults",
-        "points": [
-            {
-                "size": 8
-            },
-            {
-                "size": 8
-            },
-            {
-                "size": 8
-            }
-        ],
-        "fields": [
-            {
-                "name": "Faults/Gate_Driver_Fault",
-                "unit": "",
-                "doc": "Indicates a fault tripped by one of the gate drivers",
-                "value": 1
-            },
-            {
-                "name": "Faults/Overtemp_Fault",
-                "unit": "",
-                "doc": "Indicates a fault caused by overtemp",
-                "value": 2
-            },
-            {
-                "name": "Faults/MCU_Fault",
-                "unit": "",
-                "doc": "Indicates a fault triggered by the MCU",
-                "value": 3  
-            }
-        ]
-    },
-    {
-        "id": "0x201",
-        "desc": "Current_Info",
-        "points":[
-            {
-                "size": 16,
-                "signed": true,
-                "formatter": {
-                    "key": "divide",
-                    "arg": 10
-                }
-            },
-            {
-                "size": 16,
-                "signed": true,
-                "formatter": {
-                    "key": "divide",
-                    "arg": 10
-                }
-            },
-            {
-                "size": 16,
-                "signed": true,
-                "formatter": {
-                    "key": "divide",
-                    "arg": 10
-                }
-            },
-                        {
-                "size": 16,
-                "signed": true,
-                "formatter": {
-                    "key": "divide",
-                    "arg": 10
-                }
-            }
-        ],
-        "fields":[
-            {
-                "name": "Current_RPM_Voltage_Duty_Info/Phase_A_Current",
-                "unit": "A",
-                "doc": "Phase A current",
-                "value": 1
-            },
-            {
-                "name": "Current_RPM_Voltage_Duty_Info/Phase_B_Current",
-                "unit": "A",
-                "doc": "Phase B current",
-                "value": 2
-            },
-                        {
-                "name": "Current_RPM_Voltage_Duty_Info/Phase_C_Current",
-                "unit": "A",
-                "doc": "Phase C current",
-                "value": 3
-            },
-                        {
-                "name": "Current_RPM_Voltage_Duty_Info/DC_Current",
-                "unit": "A",
-                "doc": "DC current",
-                "value": 4
-            }
-        ]
-    },
-    {
-        "id": "0x202",
-        "desc": "Voltage_Info",
-        "points":[
-            {
-                "size": 16,
-                "signed": true,
-                "formatter": {
-                    "key": "divide",
-                    "arg": 10
-                }
-            },
-            {
-                "size": 16,
-                "signed": true,
-                "formatter": {
-                    "key": "divide",
-                    "arg": 10
-                }
-            },
-            {
-                "size": 16,
-                "signed": true,
-                "formatter": {
-                    "key": "divide",
-                    "arg": 10
-                }
-            },
-            {
-                "size": 16,
-                "signed": true,
-                "formatter": {
-                    "key": "divide",
-                    "arg": 10
-                }
-            }
-        ],
-        "fields":[
-            {
-                "name": "Current_RPM_Voltage_Duty_Info/Phase_A_Voltage",
-                "unit": "V",
-                "doc": "Phase A Voltage",
-                "value": 1
-            },
-            {
-                "name": "Current_RPM_Voltage_Duty_Info/Phase_B_Voltage",
-                "unit": "V",
-                "doc": "Phase B Voltage",
-                "value": 2
-            },
-            {
-                "name": "Current_RPM_Voltage_Duty_Info/Phase_C_Voltage",
-                "unit": "V",
-                "doc": "Phase C Voltage",
-                "value": 3
-            },
-            {
-                "name": "Current_RPM_Voltage_Duty_Info/DC_Voltage",
-                "unit": "V",
-                "doc": "DC input voltage",
-                "value": 4
-            }
-        ]
-    },
-    {
-        "id": "0x203",
-        "desc": "RPM_Duty_Info",
-        "points":[
-            {
-                "size": 16,
-                "signed": false
-            },
-            {
-            "size": 16,
-            "signed": true,
-            "formatter": {
-                "key": "divide",
-                "arg": 10
-                },
-            "sim": {
-                "min": 0,
-                "max": 359,
-                "inc_min": 0.1,
-                "inc_max": 359
-                }
-            },
-            {
-                "size": 16,
-                "name": "duty_cycle",
-                "signed": true,
-                "formatter": {
-                    "key": "divide",
-                    "arg": 10
-                },
-                "sim": {
-                    "min": -100,
-                    "max": 100,
-                    "inc_min": 1,
-                    "inc_max": 1
-                }
-            }
-        ],
-        "fields": [
-                        {
-                "name": "Current_RPM_Voltage_Duty_Info/RPM",
-                "unit": "deg/s",
-                "doc": "Motor RPM",
-                "value": 1
-            },
-            {
-                "name": "Current_RPM_Voltage_Duty_Info/Angle",
-                "unit": "degrees",
-                "doc": "Motor Angle",
-                "value": 2
-            },
-            {
-                "name": "Current_RPM_Voltage_Duty_Info/Duty_Cycle",
-                "unit": "%",
-                "doc": "Positive when the inverter is running and negative when it is regenerating",
-                "value": 3
-            }
-        ]
-    },
-    {
-        "id": "0x520",
-        "desc": "SIC_Temperatures",
-        "points": [
-            {
-                "size": 16,
-                "signed": true,
-                "formatter": {
-                    "key": "divide",
-                    "arg": 10
-                }
-            },
-            {
-                "size": 16,
-                "signed": true,
-                "formatter": {
-                    "key": "divide",
-                    "arg": 10
-                }
-            },
-            {
-                "size": 16,
-                "signed": true,
-                "formatter": {
-                    "key": "divide",
-                    "arg": 10
-                }
-            },
-            {
-                "size": 16,
-                "signed": true,
-                "formatter": {
-                    "key": "divide",
-                    "arg": 10
-                }
-            },
-            {
-                "size": 16,
-                "signed": true,
-                "formatter": {
-                    "key": "divide",
-                    "arg": 10
-                }
-            },
-            {
-                "size": 16,
-                "signed": true,
-                "formatter": {
-                    "key": "divide",
-                    "arg": 10
-                }
-            }
-        ],
-        "fields": [
-            {
-                "name": "SIC_Temperatures/SIC_A_Low_Temperature",
-                "unit": "C",
-                "doc": "Temperature of the low-side FET of the A phase",
-                "value": 1
-            },
-            {
-                "name": "SIC_Temperatures/SIC_A_High_Temperature",
-                "unit": "C",
-                "doc": "Temperature of the high-side FET of the A phase",
-                "value": 2
-            },
-            {
-                "name": "SIC_Temperatures/SIC_B_Low_Temperature",
-                "unit": "C",
-                "doc": "Temperature of the low-side FET of the B phase",
-                "value": 3
-            },
-            {
-                "name": "SIC_Temperatures/SIC_B_High_Temperature",
-                "unit": "C",
-                "doc": "Temperature of the high-side FET of the B phase",
-                "value": 4
-            },
-            {
-                "name": "SIC_Temperatures/SIC_C_Low_Temperature",
-                "unit": "C",
-                "doc": "Temperature of the low-side FET of the C phase",
-                "value": 5
-            },
-            {
-                "name": "SIC_Temperatures/SIC_C_High_Temperature",
-                "unit": "C",
-                "doc": "Temperature of the high-side FET of the C phase",
-                "value": 6
-            }
-        ]
-    },
-    {
-        "id": "0x520",
-        "desc": "Temperatures",
-        "points": [
-            {
-                "size": 16,
-                "signed": true,
-                "formatter": {
-                    "key": "divide",
-                    "arg": 10
-                }
-            },
-            {
-                "size": 16,
-                "signed": true,
-                "formatter": {
-                    "key": "divide",
-                    "arg": 10
-                }
-            },
-            {
-                "size": 16,
-                "signed": true,
-                "formatter": {
-                    "key": "divide",
-                    "arg": 10
-                }
-            }
-        ],
-        "fields":[
-            {
-                "name": "Temperatures/MCU_Temperature",
-                "unit": "C",
-                "doc": "Internal Temperature of the MCU",
-                "value": 7
-            },
-            {
-                "name": "Temperatures/Motor_Temperature_1",
-                "unit": "C",
-                "doc": "Motor Temperature 1",
-                "value": 8
-            },
-            {
-                "name": "Temperatures/Motor_Temperature_2",
-                "unit": "C",
-                "doc": "Motor Temperature 2",
-                "value": 9
-            }
-        ]
-
+        "size": 16,
+        "signed": true,
+        "formatter": {
+        "key": "divide",
+        "arg": 10
+        }
     }
+    ],
+    "fields": [
+    {
+        "name": "Auriga/SIC_Temperatures/SIC_C_Low_Temperature",
+        "unit": "C",
+        "doc": "Temperature of the low-side FET of the C phase",
+        "value": 1
+    },
+    {
+        "name": "Auriga/SIC_Temperatures/SIC_C_High_Temperature",
+        "unit": "C",
+        "doc": "Temperature of the high-side FET of the C phase",
+        "value": 2
+    }
+    ]
+    },
+    {
+    "id": "0x523",
+    "desc": "Temperatures",
+    "points": [
+      {
+        "size": 16,
+        "signed": true,
+        "formatter": {
+          "key": "divide",
+          "arg": 10
+        }
+      },
+      {
+        "size": 16,
+        "signed": true,
+        "formatter": {
+          "key": "divide",
+          "arg": 10
+        }
+      },
+      {
+        "size": 16,
+        "signed": true,
+        "formatter": {
+          "key": "divide",
+          "arg": 10
+        }
+      }
+    ],
+    "fields": [
+      {
+        "name": "Auriga/Temperatures/MCU_Temperature",
+        "unit": "C",
+        "doc": "Internal Temperature of the MCU",
+        "value": 1
+      },
+      {
+        "name": "Auriga/Temperatures/Motor_Temperature_1",
+        "unit": "C",
+        "doc": "Motor Temperature 1",
+        "value": 2
+      },
+      {
+        "name": "Auriga/Temperatures/Motor_Temperature_2",
+        "unit": "C",
+        "doc": "Motor Temperature 2",
+        "value": 3
+      }
+    ]
+  }
 ]
