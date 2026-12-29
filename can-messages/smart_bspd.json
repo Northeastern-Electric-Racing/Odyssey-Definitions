@@ -276,7 +276,7 @@
   },
   {
     "id": "0x53",
-    "desc": "Brake Windows",
+    "desc": "BSPD Windows",
     "points": [
       {
         "size": 16,
@@ -291,11 +291,17 @@
         "name": "window_max",
         "c_type": "uint16_t",
         "parse": true
+      },
+      {
+        "size": 16,
+        "signed": false,
+        "name": "threshold",
+        "c_type": "uint16_t"
       }
     ],
     "fields": [
       {
-        "name": "VCU/NewMessage/window_max",
+        "name": "BSPD/windows/window_max",
         "unit": "Adc",
         "values": [
           2
@@ -304,10 +310,19 @@
         "desc": ""
       },
       {
-        "name": "VCU/NewMessage/window_min",
+        "name": "BSPD/windows/window_min",
         "unit": "Adc",
         "values": [
           1
+        ],
+        "doc": "",
+        "desc": ""
+      },
+      {
+        "name": "BSPD/windows/threshold",
+        "unit": "",
+        "values": [
+          3
         ],
         "doc": "",
         "desc": ""
