@@ -282,8 +282,12 @@
         "size": 16,
         "signed": false,
         "name": "window_min",
-        "c_type": "uint16_t",
-        "parse": true
+        "c_type": "float",
+        "parse": true,
+        "formatter": {
+          "key": "divide",
+          "arg": 1000
+        }
       },
       {
         "size": 16,
@@ -328,6 +332,73 @@
       },
       {
         "name": "BSPD/windows/threshold",
+        "unit": "",
+        "values": [
+          3
+        ],
+        "doc": "",
+        "desc": ""
+      }
+    ]
+  },
+  {
+    "id": "0x54",
+    "desc": "Pedals Windows",
+    "points": [
+      {
+        "size": 16,
+        "signed": false,
+        "name": "window_min",
+        "c_type": "float",
+        "parse": true,
+        "formatter": {
+          "key": "divide",
+          "arg": 1000
+        }
+      },
+      {
+        "size": 16,
+        "signed": false,
+        "name": "window_max",
+        "c_type": "float",
+        "parse": true,
+        "formatter": {
+          "key": "divide",
+          "arg": 1000
+        }
+      },
+      {
+        "size": 16,
+        "signed": false,
+        "name": "threshold",
+        "c_type": "float",
+        "formatter": {
+          "key": "divide",
+          "arg": 1000
+        }
+      }
+    ],
+    "fields": [
+      {
+        "name": "VCU/windows/window_max",
+        "unit": "Adc",
+        "values": [
+          2
+        ],
+        "doc": "",
+        "desc": ""
+      },
+      {
+        "name": "VCU/windows/window_min",
+        "unit": "Adc",
+        "values": [
+          1
+        ],
+        "doc": "",
+        "desc": ""
+      },
+      {
+        "name": "VCU/windows/threshold",
         "unit": "",
         "values": [
           3
