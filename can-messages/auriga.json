@@ -78,11 +78,19 @@
             {
                 "size": 8
             }
+        ],
+        "fields": [
+            {
+                "name": "Drive_Enable/Drive_Enable",
+                "unit": "",
+                "doc": "Commanded drive enable state",
+                "value": 1
+            }
         ]
     },
     {
         "id": "0x200",
-        "desc": "Faults",
+        "desc": "Auriga_Faults",
         "points": [
             {
                 "size": 8
@@ -97,16 +105,19 @@
         "fields": [
             {
                 "name": "Faults/Gate_Driver_Fault",
+                "unit": "",
                 "doc": "Indicates a fault tripped by one of the gate drivers",
                 "value": 1
             },
             {
                 "name": "Faults/Overtemp_Fault",
+                "unit": "",
                 "doc": "Indicates a fault caused by overtemp",
                 "value": 2
             },
             {
                 "name": "Faults/MCU_Fault",
+                "unit": "",
                 "doc": "Indicates a fault triggered by the MCU",
                 "value": 3  
             }
@@ -114,7 +125,7 @@
     },
     {
         "id": "0x201",
-        "desc": "Current_RPM_Voltage_Duty_Info",
+        "desc": "Current_Info",
         "points":[
             {
                 "size": 16,
@@ -147,71 +158,6 @@
                     "key": "divide",
                     "arg": 10
                 }
-            },
-            {
-                "size": 16,
-                "signed": false
-            },
-            {
-            "size": 16,
-            "signed": true,
-            "formatter": {
-                "key": "divide",
-                "arg": 10
-                },
-            "sim": {
-                "min": 0,
-                "max": 359,
-                "inc_min": 0.1,
-                "inc_max": 359
-                }
-            },
-            {
-                "size": 16,
-                "signed": true,
-                "formatter": {
-                    "key": "divide",
-                    "arg": 10
-                }
-            },
-            {
-                "size": 16,
-                "signed": true,
-                "formatter": {
-                    "key": "divide",
-                    "arg": 10
-                }
-            },
-            {
-                "size": 16,
-                "signed": true,
-                "formatter": {
-                    "key": "divide",
-                    "arg": 10
-                }
-            },
-            {
-                "size": 16,
-                "signed": true,
-                "formatter": {
-                    "key": "divide",
-                    "arg": 10
-                }
-            },
-            {
-                "size": 16,
-                "name": "duty_cycle",
-                "signed": true,
-                "formatter": {
-                    "key": "divide",
-                    "arg": 10
-                },
-                "sim": {
-                    "min": -100,
-                    "max": 100,
-                    "inc_min": 1,
-                    "inc_max": 1
-                }
             }
         ],
         "fields":[
@@ -238,48 +184,221 @@
                 "unit": "A",
                 "doc": "DC current",
                 "value": 4
+            }
+        ]
+    },
+    {
+        "id": "0x202",
+        "desc": "Voltage_Info",
+        "points":[
+            {
+                "size": 16,
+                "signed": true,
+                "formatter": {
+                    "key": "divide",
+                    "arg": 10
+                }
             },
             {
-                "name": "Current_RPM_Voltage_Duty_Info/RPM",
-                "unit": "deg/s",
-                "doc": "Motor RPM",
-                "value": 5
+                "size": 16,
+                "signed": true,
+                "formatter": {
+                    "key": "divide",
+                    "arg": 10
+                }
             },
             {
-                "name": "Current_RPM_Voltage_Duty_Info/Angle",
-                "unit": "degrees",
-                "doc": "Motor Angle",
-                "value": 6
+                "size": 16,
+                "signed": true,
+                "formatter": {
+                    "key": "divide",
+                    "arg": 10
+                }
             },
+            {
+                "size": 16,
+                "signed": true,
+                "formatter": {
+                    "key": "divide",
+                    "arg": 10
+                }
+            }
+        ],
+        "fields":[
             {
                 "name": "Current_RPM_Voltage_Duty_Info/Phase_A_Voltage",
                 "unit": "V",
                 "doc": "Phase A Voltage",
-                "value": 7
+                "value": 1
             },
             {
                 "name": "Current_RPM_Voltage_Duty_Info/Phase_B_Voltage",
                 "unit": "V",
                 "doc": "Phase B Voltage",
-                "value": 8
+                "value": 2
             },
             {
                 "name": "Current_RPM_Voltage_Duty_Info/Phase_C_Voltage",
                 "unit": "V",
                 "doc": "Phase C Voltage",
-                "value": 9
+                "value": 3
             },
             {
                 "name": "Current_RPM_Voltage_Duty_Info/DC_Voltage",
                 "unit": "V",
                 "doc": "DC input voltage",
-                "value": 10
+                "value": 4
+            }
+        ]
+    },
+    {
+        "id": "0x203",
+        "desc": "RPM_Duty_Info",
+        "points":[
+            {
+                "size": 16,
+                "signed": false
+            },
+            {
+            "size": 16,
+            "signed": true,
+            "formatter": {
+                "key": "divide",
+                "arg": 10
+                },
+            "sim": {
+                "min": 0,
+                "max": 359,
+                "inc_min": 0.1,
+                "inc_max": 359
+                }
+            },
+            {
+                "size": 16,
+                "name": "duty_cycle",
+                "signed": true,
+                "formatter": {
+                    "key": "divide",
+                    "arg": 10
+                },
+                "sim": {
+                    "min": -100,
+                    "max": 100,
+                    "inc_min": 1,
+                    "inc_max": 1
+                }
+            }
+        ],
+        "fields": [
+                        {
+                "name": "Current_RPM_Voltage_Duty_Info/RPM",
+                "unit": "deg/s",
+                "doc": "Motor RPM",
+                "value": 1
+            },
+            {
+                "name": "Current_RPM_Voltage_Duty_Info/Angle",
+                "unit": "degrees",
+                "doc": "Motor Angle",
+                "value": 2
             },
             {
                 "name": "Current_RPM_Voltage_Duty_Info/Duty_Cycle",
                 "unit": "%",
                 "doc": "Positive when the inverter is running and negative when it is regenerating",
-                "value": 11
+                "value": 3
+            }
+        ]
+    },
+    {
+        "id": "0x520",
+        "desc": "SIC_Temperatures",
+        "points": [
+            {
+                "size": 16,
+                "signed": true,
+                "formatter": {
+                    "key": "divide",
+                    "arg": 10
+                }
+            },
+            {
+                "size": 16,
+                "signed": true,
+                "formatter": {
+                    "key": "divide",
+                    "arg": 10
+                }
+            },
+            {
+                "size": 16,
+                "signed": true,
+                "formatter": {
+                    "key": "divide",
+                    "arg": 10
+                }
+            },
+            {
+                "size": 16,
+                "signed": true,
+                "formatter": {
+                    "key": "divide",
+                    "arg": 10
+                }
+            },
+            {
+                "size": 16,
+                "signed": true,
+                "formatter": {
+                    "key": "divide",
+                    "arg": 10
+                }
+            },
+            {
+                "size": 16,
+                "signed": true,
+                "formatter": {
+                    "key": "divide",
+                    "arg": 10
+                }
+            }
+        ],
+        "fields": [
+            {
+                "name": "SIC_Temperatures/SIC_A_Low_Temperature",
+                "unit": "C",
+                "doc": "Temperature of the low-side FET of the A phase",
+                "value": 1
+            },
+            {
+                "name": "SIC_Temperatures/SIC_A_High_Temperature",
+                "unit": "C",
+                "doc": "Temperature of the high-side FET of the A phase",
+                "value": 2
+            },
+            {
+                "name": "SIC_Temperatures/SIC_B_Low_Temperature",
+                "unit": "C",
+                "doc": "Temperature of the low-side FET of the B phase",
+                "value": 3
+            },
+            {
+                "name": "SIC_Temperatures/SIC_B_High_Temperature",
+                "unit": "C",
+                "doc": "Temperature of the high-side FET of the B phase",
+                "value": 4
+            },
+            {
+                "name": "SIC_Temperatures/SIC_C_Low_Temperature",
+                "unit": "C",
+                "doc": "Temperature of the low-side FET of the C phase",
+                "value": 5
+            },
+            {
+                "name": "SIC_Temperatures/SIC_C_High_Temperature",
+                "unit": "C",
+                "doc": "Temperature of the high-side FET of the C phase",
+                "value": 6
             }
         ]
     },
@@ -287,45 +406,32 @@
         "id": "0x520",
         "desc": "Temperatures",
         "points": [
-            
+            {
+                "size": 16,
+                "signed": true,
+                "formatter": {
+                    "key": "divide",
+                    "arg": 10
+                }
+            },
+            {
+                "size": 16,
+                "signed": true,
+                "formatter": {
+                    "key": "divide",
+                    "arg": 10
+                }
+            },
+            {
+                "size": 16,
+                "signed": true,
+                "formatter": {
+                    "key": "divide",
+                    "arg": 10
+                }
+            }
         ],
-        "fields": [
-            {
-                "name": "Temperatures/SIC_A_Low_Temperature",
-                "unit": "C",
-                "doc": "Temperature of the low-side FET of the A phase",
-                "value": 1
-            },
-            {
-                "name": "Temperatures/SIC_A_High_Temperature",
-                "unit": "C",
-                "doc": "Temperature of the high-side FET of the A phase",
-                "value": 2
-            },
-            {
-                "name": "Temperatures/SIC_B_Low_Temperature",
-                "unit": "C",
-                "doc": "Temperature of the low-side FET of the B phase",
-                "value": 3
-            },
-            {
-                "name": "Temperatures/SIC_B_High_Temperature",
-                "unit": "C",
-                "doc": "Temperature of the high-side FET of the B phase",
-                "value": 4
-            },
-            {
-                "name": "Temperatures/SIC_C_Low_Temperature",
-                "unit": "C",
-                "doc": "Temperature of the low-side FET of the C phase",
-                "value": 5
-            },
-            {
-                "name": "Temperatures/SIC_C_High_Temperature",
-                "unit": "C",
-                "doc": "Temperature of the high-side FET of the C phase",
-                "value": 6
-            },
+        "fields":[
             {
                 "name": "Temperatures/MCU_Temperature",
                 "unit": "C",
@@ -345,5 +451,6 @@
                 "value": 9
             }
         ]
+
     }
 ]
