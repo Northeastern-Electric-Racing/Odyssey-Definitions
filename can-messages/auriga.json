@@ -5,6 +5,7 @@
     "points": [
       {
         "size": 16,
+        "name": "q_current",
         "signed": true,
         "formatter": {
           "key": "divide",
@@ -13,6 +14,7 @@
       },
       {
         "size": 16,
+        "name": "d_current",
         "signed": true,
         "formatter": {
           "key": "divide",
@@ -41,6 +43,7 @@
     "points": [
       {
         "size": 16,
+        "name": "dcl",
         "signed": false,
         "formatter": {
           "key": "divide",
@@ -49,6 +52,7 @@
       },
       {
         "size": 16,
+        "name": "ccl",
         "signed": false,
         "formatter": {
           "key": "divide",
@@ -76,7 +80,8 @@
     "desc": "Drive_Enable",
     "points": [
       {
-        "size": 8
+        "size": 8,
+        "name": "drive_enable"
       }
     ],
     "fields": [
@@ -93,13 +98,16 @@
     "desc": "Auriga_Faults",
     "points": [
       {
-        "size": 8
+        "size": 8,
+        "name": "gd_fault"
       },
       {
-        "size": 8
+        "size": 8,
+        "name": "overtemp_fault"
       },
       {
-        "size": 8
+        "size": 8,
+        "name": "mcu_fault"
       }
     ],
     "fields": [
@@ -129,6 +137,7 @@
     "points": [
       {
         "size": 16,
+        "name": "phase_a_current",
         "signed": true,
         "formatter": {
           "key": "divide",
@@ -137,6 +146,7 @@
       },
       {
         "size": 16,
+        "name": "phase_b_current",
         "signed": true,
         "formatter": {
           "key": "divide",
@@ -145,6 +155,7 @@
       },
       {
         "size": 16,
+        "name": "phase_c_current",
         "signed": true,
         "formatter": {
           "key": "divide",
@@ -153,6 +164,7 @@
       },
       {
         "size": 16,
+        "name": "dc_current",
         "signed": true,
         "formatter": {
           "key": "divide",
@@ -193,6 +205,7 @@
     "points": [
       {
         "size": 16,
+        "name": "phase_a_voltage",
         "signed": true,
         "formatter": {
           "key": "divide",
@@ -201,6 +214,7 @@
       },
       {
         "size": 16,
+        "name": "phase_b_voltage",
         "signed": true,
         "formatter": {
           "key": "divide",
@@ -209,6 +223,7 @@
       },
       {
         "size": 16,
+        "name": "phase_c_voltage",
         "signed": true,
         "formatter": {
           "key": "divide",
@@ -217,6 +232,7 @@
       },
       {
         "size": 16,
+        "name": "dc_voltage",
         "signed": true,
         "formatter": {
           "key": "divide",
@@ -257,10 +273,12 @@
     "points": [
       {
         "size": 16,
+        "name": "RPM",
         "signed": true
       },
       {
         "size": 16,
+        "name": "motor_angle",
         "signed": true,
         "formatter": {
           "key": "divide",
@@ -316,6 +334,7 @@
     "points": [
       {
         "size": 16,
+        "name": "sic_a_low_temp",
         "signed": true,
         "formatter": {
           "key": "divide",
@@ -324,6 +343,7 @@
       },
       {
         "size": 16,
+        "name": "sic_a_high_temp",
         "signed": true,
         "formatter": {
           "key": "divide",
@@ -352,6 +372,7 @@
     "points": [
       {
         "size": 16,
+        "name": "sic_b_low_temp",
         "signed": true,
         "formatter": {
           "key": "divide",
@@ -360,6 +381,7 @@
       },
       {
         "size": 16,
+        "name": "sic_b_high_temp",
         "signed": true,
         "formatter": {
           "key": "divide",
@@ -388,6 +410,7 @@
     "points": [
       {
         "size": 16,
+        "name": "sic_c_low_temp",
         "signed": true,
         "formatter": {
           "key": "divide",
@@ -396,6 +419,7 @@
       },
       {
         "size": 16,
+        "name": "sic_c_high_temp",
         "signed": true,
         "formatter": {
           "key": "divide",
@@ -424,6 +448,7 @@
     "points": [
       {
         "size": 16,
+        "name": "mcu_temp",
         "signed": true,
         "formatter": {
           "key": "divide",
@@ -432,6 +457,7 @@
       },
       {
         "size": 16,
+        "name": "motor_temp_1",
         "signed": true,
         "formatter": {
           "key": "divide",
@@ -440,6 +466,7 @@
       },
       {
         "size": 16,
+        "name": "motor_temp_2",
         "signed": true,
         "formatter": {
           "key": "divide",
