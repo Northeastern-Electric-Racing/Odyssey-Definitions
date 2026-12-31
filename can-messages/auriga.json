@@ -95,19 +95,15 @@
   },
   {
     "id": "0x200",
-    "desc": "Auriga_Faults",
+    "desc": "Gate_Driver_Faults_1",
     "points": [
       {
-        "size": 8,
-        "name": "gd_fault"
+        "size": 32,
+        "name": "gd_fault1"
       },
       {
-        "size": 8,
-        "name": "overtemp_fault"
-      },
-      {
-        "size": 8,
-        "name": "mcu_fault"
+        "size": 32,
+        "name": "gd_fault2"
       }
     ],
     "fields": [
@@ -118,16 +114,10 @@
         "value": 1
       },
       {
-        "name": "Auriga/Faults/Overtemp_Fault",
+        "name": "Auriga/Faults/Gate_Driver_Fault_2",
         "unit": "",
-        "doc": "Indicates a fault caused by overtemp",
+        "doc": "Indicates a fault tripped by one of the gate drivers",
         "value": 2
-      },
-      {
-        "name": "Auriga/Faults/MCU_Fault",
-        "unit": "",
-        "doc": "Indicates a fault triggered by the MCU",
-        "value": 3
       }
     ]
   },
@@ -324,6 +314,44 @@
         "name": "Auriga/RPM_Duty_Info/Duty_Cycle",
         "unit": "%",
         "doc": "Positive when the inverter is running and negative when it is regenerating",
+        "value": 3
+      }
+    ]
+  },
+  {
+    "id": "0x204",
+    "desc": "Gate_Driver_Faults_2",
+    "points": [
+      {
+        "size": 16,
+        "name": "gd_fault3"
+      },
+      {
+        "size": 16,
+        "name": "overtemp_fault"
+      },
+      {
+        "size": 16,
+        "name": "mcu_fault"
+      }
+    ],
+    "fields": [
+      {
+        "name": "Auriga/Faults/Gate_Driver_Fault_3",
+        "unit": "",
+        "doc": "Indicates a fault tripped by one of the gate drivers",
+        "value": 1
+      },
+      {
+        "name": "Auriga/Faults/Overtemp_Fault",
+        "unit": "",
+        "doc": "Indicates a fault caused by overtemp",
+        "value": 2
+      },
+      {
+        "name": "Auriga/Faults/MCU_Fault",
+        "unit": "",
+        "doc": "Indicates a fault triggered by the MCU",
         "value": 3
       }
     ]
