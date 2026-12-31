@@ -323,7 +323,7 @@
     "desc": "Gate_Driver_Faults_2",
     "points": [
       {
-        "size": 16,
+        "size": 32,
         "name": "gd_fault3"
       },
       {
