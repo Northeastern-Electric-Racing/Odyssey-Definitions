@@ -82,6 +82,10 @@
       {
         "size": 8,
         "name": "drive_enable"
+      },
+      {
+        "size": 8,
+        "name": "drive_direction"
       }
     ],
     "fields": [
@@ -90,6 +94,12 @@
         "unit": "",
         "doc": "Commanded drive enable state",
         "value": 1
+      },
+      {
+        "name": "Auriga/Drive_Enable/Drive_Direction",
+        "unit": "",
+        "doc": "Commanded drive direction",
+        "value": 2
       }
     ]
   },
