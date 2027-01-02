@@ -263,12 +263,12 @@
     "points": [
       {
         "size": 16,
-        "name": "RPM",
+        "name": "ERPM",
         "signed": true
       },
       {
         "size": 16,
-        "name": "motor_angle",
+        "name": "electrical_angle",
         "signed": true,
         "formatter": {
           "key": "divide",
@@ -299,14 +299,14 @@
     ],
     "fields": [
       {
-        "name": "Auriga/RPM_Duty_Info/RPM",
+        "name": "Auriga/RPM_Duty_Info/ERPM",
         "unit": "rpm",
         "doc": "Motor RPM",
         "value": 1
       },
       {
-        "name": "Auriga/RPM_Duty_Info/Angle",
-        "unit": "degrees",
+        "name": "Auriga/RPM_Duty_Info/Electrical_Angle",
+        "unit": "radians",
         "doc": "Motor Angle",
         "value": 2
       },
