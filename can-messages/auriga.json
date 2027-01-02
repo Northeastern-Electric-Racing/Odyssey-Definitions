@@ -105,7 +105,7 @@
   },
   {
     "id": "0x200",
-    "desc": "Gate_Driver_Faults_1",
+    "desc": "Gate_Driver_Faults_one",
     "points": [
       {
         "size": 32,
@@ -330,7 +330,7 @@
   },
   {
     "id": "0x204",
-    "desc": "Gate_Driver_Faults_2",
+    "desc": "Gate_Driver_Faults_two",
     "points": [
       {
         "size": 32,
